@@ -1,0 +1,4 @@
+patient_id	total_all_cells	normal_epithelial_N	HC_CNV_SUPPORTED	BROADER_TUMOR_EPITHELIAL	LEGACY_489	REVISED_992	HC_Q95_SENSITIVITY	legacy_revised_intersection	legacy_only	revised_only
+P1	10678	232	20	1036	44	72	71	0	44	72
+P2	8583	2327	2	262	30	6	21	1	29	5
+P4	18516	65	603	1353	415	914	612	415	0	499
