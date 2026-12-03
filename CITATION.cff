@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and the version of this repository used."
+title: "Patient-aware multidimensional evidence assessment of recurrent malignant transcriptional programs in esophageal squamous cell carcinoma"
+type: software
+version: "2026.11.20"
+authors:
+  - family-names: Wei
+    given-names: Ruiguo
+    orcid: "https://orcid.org/0009-0002-4744-3936"
+  - family-names: Liang
+    given-names: Gaofeng
+    orcid: "https://orcid.org/0000-0003-0097-0296"
+repository-code: "https://github.com/wrg112/ESCC_RMP_reproducibility"
+license: MIT
+abstract: "Frozen signatures, patient-level outputs, statistical replay and figure source records associated with the revised ESCC study."
+keywords:
+  - esophageal squamous cell carcinoma
+  - single-cell RNA sequencing
+  - cNMF
+  - partial conjunction

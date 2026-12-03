@@ -7,6 +7,12 @@ Ruiguo Wei and Gaofeng Liang
 
 This repository contains frozen transcriptional signatures, patient-level inputs, complete statistical results and figure source data for seven recurrent malignant programs (C01–C07) in esophageal squamous cell carcinoma. The workflow distinguishes recurrence of fitted gene-loading structure from patient representation, external RNA coordination, paired tissue effects and exploratory PDO cisplatin associations. Evidence is reported by domain and measurement condition; the descriptive EDSC bridge is not an independently calibrated universal ranking algorithm.
 
+## Second-round revision
+
+Round 2 extends the GSE199654 patient-count tests to 100,000 matched draws, adds minimum cell-count sensitivity for histological states, and evaluates within-tumor protein coherence in the Liu and Zhao cohorts. The fixed Top50 and nested Top100 signatures are the published files in `signatures/`. Figures 1, 6, 9 and S8–S11 were updated. Figures S14–S15 were added.
+
+Install the pinned Python 3.10 environment below. To work from archived outputs or regenerate from public assays, follow [Round 2 reproduction](docs/round2.md). Start with the exact paths for Tables S4E, S6I, S7D–E and S10 in [the supplementary index](docs/supplementary_tables.tsv), then render any changed figure with `python scripts/plot_figures.py <figure>`. The older patient-count tables are first-round comparisons. The formal Round 2 PC2 and PC8 rows have `B=100000`.
+
 ## Datasets and provenance
 
 Independent discovery uses GSE160269 (60 patients; 44,547 cells) and GSE188900 (six patient analysis groups P1–P6; 6,801 cells). GSE196756 remains an auxiliary tumor-associated epithelial/CNV audit. External RNA uses GSE199654 and GSE203067; the latter has only two of four evaluable patients and is descriptive. Paired bulk RNA comprises GSE53622 and GSE53624 within GSE53625 (60+119=179 pairs). Protein evidence uses PXD021701/IPX0002501000 (124 pairs) and PXD035562/PRJNA861875 (57 pairs). PDO expression is GSE269447, with ten author-AUC models and 12 Day-15 models, nine overlapping the AUC series.
@@ -17,9 +23,9 @@ The primary proteome contains the complete seven-program Top50/Top100 patient-fi
 
 | Path | Contents |
 |---|---|
-| `data/processed/` | Frozen signatures, discovery matrices, patient/null/simulation records and final figure inputs |
-| `data/metadata/` | Dataset catalog, current parameters, original configurations and decision-rule inputs |
-| `results/tables/` | Submitted results grouped by scientific domain, including null and sensitivity results |
+| `signatures/`, `discovery/`, `figures/` and root-level tables | Frozen signatures, discovery records and figure source data |
+| `metadata/` | Dataset catalog, current parameters, original configurations and decision-rule inputs |
+| `external_rna/`, `tissue_rna/`, `proteomics/`, `pdo/` and `evidence/` | Submitted results, nulls and sensitivities by scientific domain |
 | `scripts/verify.py` | Portable verification and statistical replay |
 | `scripts/replay.py` | Original 82-check endpoint reconstruction |
 | `scripts/analysis/` | Necessary raw-data generating analyses, organized by subject |
@@ -28,7 +34,7 @@ The primary proteome contains the complete seven-program Top50/Top100 patient-fi
 | `scripts/plotting/` | Shared final plotting implementations |
 | `docs/` | Methods, data definitions, access instructions and table/figure indexes |
 
-No raw sequencing matrix, original clinical workbook or complete third-party gene-set library is redistributed. All included datasets are ordinary text files. Larger tables are split at complete rows below 24 MiB per file; the catalog reader reconstructs their exact logical contents.
+No raw sequencing matrix, original clinical workbook or complete third-party gene-set library is redistributed. First-round tables are ordinary text. Round 2 also includes compressed TSVs and NumPy arrays of derived statistics. Larger tables are split at complete rows below 24 MiB per file; the catalog reader reconstructs their exact logical contents.
 
 ## Installation
 
@@ -52,15 +58,15 @@ The archived parameter-grid cache would occupy 124,728,960 uncompressed bytes an
 
 ## Output tables and figures
 
-[datasets.tsv](docs/datasets.tsv) lists each dataset once with its scientific purpose, analysis unit, supplement mapping, dimensions and logical checksum. [supplementary_tables.tsv](docs/supplementary_tables.tsv) maps Tables S1–S10 to their current files; filenames no longer depend on a flat list of supplement numbers. The formal supplement comprises one Online Resource 1 with Methods M1–M8, Tables S1–S10 and Figures S1–S13.
+[datasets.tsv](docs/datasets.tsv) lists each dataset once with its scientific purpose, analysis unit, supplement mapping, dimensions and logical checksum. [supplementary_tables.tsv](docs/supplementary_tables.tsv) maps Tables S1–S10 to their current files; filenames no longer depend on a flat list of supplement numbers. The formal supplement comprises one Online Resource 1 with Methods M1–M8, Tables S1–S10 and Figures S1–S15.
 
-[figures.tsv](docs/figures.tsv) maps Main Figures 1–9 and Supplementary Figures S1–S13 to the final source tables, original submitted-image checksums and rendering command. Render one figure in a separate process:
+[figures.tsv](docs/figures.tsv) maps Main Figures 1–9 and Supplementary Figures S1–S15 to the final source tables, original submitted-image checksums and rendering command. Render one figure in a separate process:
 
 ```text
 python scripts/plot_figures.py Fig1 --output results/figures
 ```
 
-Replace Fig1 with the indexed figure. The repository preparation checked source inputs and scripts; it did not regenerate figures. [Methods](docs/methods.md) and the [data dictionary](docs/data_dictionary.md) explain units, statistical families, missingness and inferential limits.
+Replace Fig1 with the indexed figure. The first-round and second-round plotting commands use frozen source inputs. [Methods](docs/methods.md) and the [data dictionary](docs/data_dictionary.md) explain units, statistical families, missingness and inferential limits.
 
 ## Data availability
 
