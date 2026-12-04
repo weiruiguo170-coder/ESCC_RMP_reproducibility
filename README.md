@@ -192,7 +192,11 @@ Each command writes PDF, SVG and PNG. The nine Round 2 renders also write TIFF. 
 
 Wei, R. and Liang, G. *Patient-aware multidimensional evidence assessment of recurrent malignant transcriptional programs in esophageal squamous cell carcinoma*. Manuscript in revision at *Functional & Integrative Genomics*. Cite the code commit used alongside the manuscript.
 
-The first-round public record is [commit `147b085`](https://github.com/weiruiguo170-coder/ESCC_RMP_reproducibility/tree/147b0852514c7ca1a08b3b891c4617c0b35c4358). The fixed second-round archive [v2.0.0, DOI 10.5281/zenodo.24784142](https://doi.org/10.5281/zenodo.24784142) corresponds to [commit `2c6f41e`](https://github.com/weiruiguo170-coder/ESCC_RMP_reproducibility/tree/2c6f41eca56bc5b2e9464f1085fa2584292b05a1) and preserves that release's flattened layout. This README describes the corrected layout. Record the commit containing this layout when citing a checkout of the [GitHub repository](https://github.com/weiruiguo170-coder/ESCC_RMP_reproducibility).
+The first-round public version is identified by commit [147b0852514c7ca1a08b3b891c4617c0b35c4358](https://github.com/weiruiguo170-coder/ESCC_RMP_reproducibility/tree/147b0852514c7ca1a08b3b891c4617c0b35c4358).
+
+The fixed second-round reproducibility archive is available through Zenodo ([DOI: 10.5281/zenodo.24784142](https://doi.org/10.5281/zenodo.24784142)) and corresponds to GitHub commit [5df683b691b865b0af611d51b19b21164149c78b](https://github.com/weiruiguo170-coder/ESCC_RMP_reproducibility/tree/5df683b691b865b0af611d51b19b21164149c78b), which contains the corrected directory structure, frozen analysis results, reproducibility scripts, and figure source data.
+
+The historical GitHub tag `v2.0.0` points to the earlier flattened snapshot and should not be used as the reference for the corrected second-round archive. Subsequent documentation-only corrections do not alter the archived scientific results or analysis code. The README bundled inside the Zenodo archive still carries the earlier version mapping; the mapping stated here supersedes it.
 
 Correspondence may be addressed to Gaofeng Liang (lgfeng990448@163.com).
 
