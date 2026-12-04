@@ -125,7 +125,7 @@ python scripts/analysis/external_single_cell/run_real.py --maximum 100000
 python scripts/analysis/external_single_cell/run_simulation.py --maximum 100000
 ```
 
-For the final results and figures, use the archived tables in [external_rna/round2](external_rna/round2/). The [Round 2 protocol](docs/round2.md) gives the verified command to replay the real-patient stage from archived draws. The combined `summarize.py` CLI currently stops during simulation aggregation because a local variable shadows the baseline loader. The archived simulated-world tables remain available for figure reproduction.
+For the final results and figures, use the archived tables in [external_rna/round2](external_rna/round2/). The [Round 2 protocol](docs/round2.md) gives the verified command to replay the real-patient stage from archived draws. The combined `summarize.py` CLI runs the frozen replay from archived draws; see `docs/round2.md` for the archived replay. The archived simulated-world tables remain available for figure reproduction.
 
 ### B. Pathology minimum-cell-count sensitivity
 
@@ -145,7 +145,7 @@ The standard analysis measures signed Spearman coordination among detected signa
 
 Within-tumor coherence measures cross-patient covariation among proteins within the tumor cohort. The paired tumor–adjacent analysis measures the direction and magnitude of the within-pair abundance change. Both measurements are available on their original scales. The descriptive P criterion uses the paired abundance contrast.
 
-Place `41467_2021_25202_MOESM3_ESM.xlsx` and `PMC8368010_supplementaryFiles.zip` in `Liu2021/` and the Zhao `Table1.xlsx` and `Table2.xlsx` in `Zhao2024/` under `ESCC_INPUT_ROOT`. The archive supplies `41467_2021_25202_MOESM10_ESM.xlsx`. Use the original workbooks and sheet structure. In the documented Python 3.10.11 environment, `prepare_inputs.py` requires a compatibility correction to its file checksum helper, which currently calls the Python 3.11 `hashlib.file_digest` API. This affects publisher workbook preparation. The archived results, figure commands and frozen verification run in the documented environment.
+Place `41467_2021_25202_MOESM3_ESM.xlsx` and `PMC8368010_supplementaryFiles.zip` in `Liu2021/` and the Zhao `Table1.xlsx` and `Table2.xlsx` in `Zhao2024/` under `ESCC_INPUT_ROOT`. The archive supplies `41467_2021_25202_MOESM10_ESM.xlsx`. Use the original workbooks and sheet structure. In the documented Python 3.10.11 environment, `prepare_inputs.py` reads workbook hashes with a chunked `hashlib.sha256` read, so no manual correction is needed. The archived results, figure commands and frozen verification run in the documented environment.
 
 ```text
 python scripts/analysis/proteomic_coherence/prepare_inputs.py
