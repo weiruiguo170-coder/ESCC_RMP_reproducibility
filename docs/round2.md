@@ -6,19 +6,26 @@ This update uses the public first-round records at commit `147b0852514c7ca1a08b3
 
 Obtain the author epithelial count matrix and metadata from [GSE199654](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE199654) (the [GEO supplementary directory](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE199nnn/GSE199654/suppl/) provides the deposited files). Place the UMI and metadata files ending in `_epithelial_cells.txt.gz` under `<input>/GSE199654/`. The Phase E reader keeps tumor-origin epithelial cells with 200–5,999 detected genes and mitochondrial fraction below 5%. It produces a nonnegative integer matrix for 14 patients and 2,046 cells. Ten patients pass the 20-cell floor. Subsampling caps an individual patient at 500 cells. Per-patient gene eligibility requires at least 3 detected cells, 5% detection and nonzero variance. Each evaluable signature requires at least 10 genes and at least 20% of on-platform signature genes.
 
-Run from the repository root:
+Run the original preprocessing and background generation from the repository root:
 
 ```text
 python scripts/analysis/external_single_cell/preprocess_gse199654.py
 python scripts/analysis/external_single_cell/run_real.py --maximum 100000
 python scripts/analysis/external_single_cell/run_simulation.py --maximum 100000
+```
+
+Frozen replay: use a separate A output directory (set `ESCC_R2_A_OUTPUT`; it defaults to `<output>/round2/external_rna/`), copy `external_rna/round2/source_data/` to its `source_data/` directory, then run the combined summary and diagnostics from the repository root:
+
+```text
 python scripts/analysis/external_single_cell/summarize.py --real-maximum 100000 --simulation-maximum 100000
 python scripts/analysis/external_single_cell/plot_diagnostics.py
 ```
 
+The frozen replay uses the current `summarize.py`, which includes the variable rename applied in this round.
+
 The preprocessing output defaults to `<input>/round2/GSE199654_malignant_ready.h5ad`. Set `ESCC_R2_GSE199654_H5AD` to use an existing copy of that frozen matrix. The real and simulation extensions use seeds 2026120201 and 2026120202. Calibration retains the original ordered matched-set prefix and draws from detection and mean-expression strata. For each evaluable patient, the upper-tail probability is `(exceedances + 1)/(draws + 1)`. Unevaluable patients contribute a conservative value of 1 to the order statistic. For the 14 enrolled patients, `P_PC(u) = min(1, (15-u)*p_(u))`, with the recorded evaluability rule. Holm correction spans C01–C07 separately for u = 2 and u = 8 at each signature size. Simultaneous 95% Monte Carlo limits determine the figure annotations. The reference cohort-mean Q and the nine fixed-cell technical specifications retain their published estimates. PC2 and PC8 describe patient-count support outside the fixed D/R/Q/P criteria.
 
-The two formal seven-program tables and patient-level tails are in [external_rna/round2](../external_rna/round2/). The 1,000- and 10,000-draw rows are labeled prefix sensitivities. The controlled-world summaries preserve both missingness scopes and the reference fourfold-depth comparison. To regenerate the summary using the archived Round 2 draws, copy `external_rna/round2/source_data/` to the `source_data/` directory of the A output path before running `summarize.py`. The A output defaults to `<output>/round2/external_rna/` and is configurable with `ESCC_R2_A_OUTPUT`.
+The two formal seven-program tables and patient-level tails are in [external_rna/round2](../external_rna/round2/). The 1,000- and 10,000-draw rows are labeled prefix sensitivities. The controlled-world summaries preserve both missingness scopes and the reference fourfold-depth comparison.
 
 ## Pathological-state cell thresholds (B)
 
@@ -34,6 +41,8 @@ python scripts/analysis/proteomic_coherence/prepare_inputs.py
 python scripts/analysis/proteomic_coherence/analysis.py
 python scripts/analysis/proteomic_coherence/plot_diagnostics.py
 ```
+
+The frozen replay uses the current `prepare_inputs.py`, which reads workbook hashes with a chunked `hashlib.sha256` read.
 
 Extraction keeps source accessions and symbols. Analysis collapses eligible accessions within each gene, uses the original Liu log2 values and applies log2 after collapsing Zhao ratios. The primary analysis uses signed pairwise Spearman correlation, a 70% detection/overlap rule, and 10,000 matched sets per evaluable signature. The seed is 20261202. The bootstrap uses 500 patient resamples, a prespecified 64-background-set panel and seed 20261204. BH correction is performed separately for seven programs by cohort, signature size and analysis setting. The archived results include Pearson, 90% detection, alternate seed 20261203, Liu TMT centering and Zhao ESTIMATE comparisons. Match balance and achieved draw counts are retained in `04_matched_null_balance.tsv`. The main output defaults to `<output>/round2/proteomics/` and can be directed with `ESCC_R2_C_OUTPUT`. Source clinical workbooks and sample-linkage tables are regenerated locally from the publisher supplements.
 
