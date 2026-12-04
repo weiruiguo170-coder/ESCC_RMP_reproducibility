@@ -1,6 +1,6 @@
 # Data definitions
 
-`datasets.tsv` lists scientific purpose, supplement mapping, observation unit, dimensions and logical SHA256 for each dataset. `data/metadata/catalog.json` additionally maps logical publication filenames to current physical paths. A partitioned table repeats its header in each part; the reader includes the first header once and concatenates all data rows in order. Every logical checksum is verified before analysis.
+`datasets.tsv` lists scientific purpose, supplement mapping, observation unit, dimensions and logical SHA256 for each dataset. `metadata/catalog.json` additionally maps logical publication filenames to current physical paths. A partitioned table repeats its header in each part; the reader includes the first header once and concatenates all data rows in order. Run `python scripts/verify.py` to verify logical checksums.
 
 Programs are C01–C07, often prefixed RMP_. Frozen Top100 lists contain the ordered Top50 prefix. Empty numeric fields indicate missing, unavailable or ineligible measurements, never zero support. `NOT_EVALUABLE`, `LIMITED_SUPPORT`, `NOT_ESTABLISHED` and `SUPPORTED_WITHIN_SCOPE` are distinct states.
 
