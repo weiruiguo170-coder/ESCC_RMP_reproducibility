@@ -52,7 +52,7 @@ for k,row in grid.set_index(['RMP','size']).sort_index().iterrows():
 ret=pd.DataFrame(ret,columns=['RMP','size','all','retained','determinate','all_fraction','determinate_fraction']).set_index(['RMP','size'])
 verify('All paths denominator',ret.all_fraction,bridge.reference_retention_all)
 verify('Determinate denominator',ret.determinate_fraction,bridge.reference_retention_determinate_only)
-e1=ROOT/'data/metadata/evidence'
+e1=ROOT/'metadata/evidence'
 module=importlib.util.spec_from_file_location('baseline',ROOT/'scripts/evidence/decision_rules.py')
 frozen=importlib.util.module_from_spec(module);module.loader.exec_module(frozen)
 cfg=json.loads(data_path('E1_RULES_CONFIG.json').read_text())

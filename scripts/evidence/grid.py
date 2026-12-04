@@ -86,7 +86,7 @@ def main():
     try:summary,integrity=generate(records,qc,cfg,key,stream)
     finally:
         if stream:stream.close()
-    expected=json.loads((ROOT/'data/metadata/evidence/parameter_grid_integrity.json').read_text())
+    expected=json.loads((ROOT/'metadata/evidence/parameter_grid_integrity.json').read_text())
     for k in ['bytes','rows','sha256']:assert integrity[k]==expected[k],(k,integrity[k],expected[k])
     import pandas as pd,numpy as np
     observed=pd.DataFrame(summary).sort_values(['RMP','size','QC']).reset_index(drop=True)

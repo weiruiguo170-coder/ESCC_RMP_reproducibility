@@ -189,16 +189,16 @@ def summarize_simulation(maximum):
     write(calls, OUT / "source_data/simulation_world_decisions.tsv.gz")
     for (mech, scope, B, u, prog, truth_flag), g in calls.groupby(
             ["mechanism", "scope", "B", "u", "program", "truth_target"]):
-        baseline = g.supported_1000
+        supported_at_1000 = g.supported_1000
         n = len(g)
         k = int(g.supported.sum())
         point, lo, hi = rate(k, n)
         report.append(dict(mechanism=mech, scope=scope, method="RAW_RANK", B=B, u=u, program=prog,
             truth_target=truth_flag, rule="PC_HOLM", worlds=n, evaluable=int(g.status.ne("NOT_EVALUABLE").sum()),
             positives=k, proportion=point, Wilson_95_low=lo, Wilson_95_high=hi,
-            gained_vs_B1000=int((g.supported & ~baseline).sum()),
-            lost_vs_B1000=int((~g.supported & baseline).sum()),
-            proportion_change_vs_B1000=(k-int(baseline.sum()))/n))
+            gained_vs_B1000=int((g.supported & ~supported_at_1000).sum()),
+            lost_vs_B1000=int((~g.supported & supported_at_1000).sum()),
+            proportion_change_vs_B1000=(k-int(supported_at_1000.sum()))/n))
     for (mech, scope, B, u), block in calls.groupby(["mechanism", "scope", "B", "u"]):
         data = block[~block.truth_target].groupby("world")[["supported", "supported_1000"]].any()
         k, n = int(data.supported.sum()), len(data)

@@ -6,8 +6,14 @@ sys.path.insert(0,str(ROOT/'scripts'));sys.path.insert(0,str(ROOT/'scripts/plott
 from _paths import data_path,resolve_data
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('figure');p.add_argument('--output',type=Path,default=ROOT/'results/figures');args=p.parse_args()
-    name=args.figure;allowed=[f'Fig{i}' for i in range(1,10)]+[f'FigS{i}' for i in range(1,14)]
-    if name not in allowed:p.error('Use Fig1–Fig9 or FigS1–FigS13')
+    name=args.figure
+    if name in {'Fig1','Fig6','Fig9','FigS8','FigS9','FigS10','FigS11','FigS14','FigS15'}:
+        import subprocess
+        subprocess.run([sys.executable, str(ROOT/'scripts/plotting/round2/render_figures.py'),
+                        name, '--output', str(args.output)], check=True)
+        return
+    allowed=[f'Fig{i}' for i in range(1,10)]+[f'FigS{i}' for i in range(1,16)]
+    if name not in allowed:p.error('Use Fig1–Fig9 or FigS1–FigS15')
     args.output.mkdir(parents=True,exist_ok=True)
     import matplotlib;matplotlib.use('Agg')
     import matplotlib.pyplot as plt

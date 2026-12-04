@@ -1,11 +1,11 @@
 """Resolve versioned scientific datasets and explicit input/output locations."""
 from pathlib import Path
-import io,json,os
+import hashlib,io,json,os
 import pandas as pd
 ROOT=REPO_ROOT=Path(__file__).resolve().parents[1]
 INPUT_ROOT=Path(os.environ.get('ESCC_INPUT_ROOT',str(ROOT/'data/raw')))
 OUTPUT_ROOT=Path(os.environ.get('ESCC_OUTPUT_ROOT',str(ROOT/'results/reproduced')))
-_CATALOG=json.loads((ROOT/'data/metadata/catalog.json').read_text(encoding='utf-8'))
+_CATALOG=json.loads((ROOT/'metadata/catalog.json').read_text(encoding='utf-8'))
 def entry(name):
     s=str(name).replace('\\','/')
     for cohort in ['GSE160269','GSE188900']:
@@ -20,7 +20,14 @@ def entry(name):
     raise KeyError('Dataset is absent or ambiguous: '+s)
 def dataset_bytes(name):
     e=entry(name);files=[ROOT/p for p in e['files']]
-    return files[0].read_bytes()+b''.join(p.read_bytes().split(b'\n',1)[1] for p in files[1:])
+    contents = files[0].read_bytes() + b''.join(
+        p.read_bytes().split(b'\n', 1)[1] for p in files[1:]
+    )
+    if b'\r\n' in contents:
+        normalized = contents.replace(b'\r\n', b'\n')
+        if hashlib.sha256(normalized).hexdigest() == e['sha256']:
+            return normalized
+    return contents
 def data_path(name):
     e=entry(name)
     if len(e['files'])!=1:raise ValueError('Partitioned table: use read_table or resolve_data')
@@ -33,6 +40,14 @@ def resolve_data(value):
     code={'frozen_classifier.py':'scripts/evidence/decision_rules.py','E1_RULES_EXECUTABLE.py':'scripts/evidence/classification.py','coherence_engine.py':'scripts/analysis/revision/coherence_engine.py'}
     if p.name in code:return ROOT/code[p.name]
     if p.exists():return p
+    try:
+        release_path = p.relative_to(ROOT / 'data' / 'metadata')
+    except ValueError:
+        release_path = None
+    if release_path is not None:
+        mapped = ROOT / 'metadata' / release_path
+        if mapped.is_file():
+            return mapped
     try:e=entry(value)
     except KeyError:return p
     return ROOT/e['files'][0] if len(e['files'])==1 else io.BytesIO(dataset_bytes(value))

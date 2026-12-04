@@ -1,7 +1,7 @@
 {
   "S10_controlled_claim_operating_characteristics.tsv": {
     "files": [
-      "results/tables/evidence/controlled_claim_operating_characteristics.tsv"
+      "evidence/controlled_claim_operating_characteristics.tsv"
     ],
     "sha256": "68f36ed0c7faca03f287de970f60ef1a41184f00bc7f974b7311545ba2377dca",
     "rows": 6048,
@@ -12,7 +12,7 @@
   },
   "S10_controlled_mean_null_family.tsv": {
     "files": [
-      "results/tables/evidence/controlled_mean_null_family.tsv"
+      "evidence/controlled_mean_null_family.tsv"
     ],
     "sha256": "e2cb464764d6a38de0be19638851f1f526d63204e2022ff48ccd6327d78f5b90",
     "rows": 36,
@@ -23,7 +23,7 @@
   },
   "S10_controlled_sensitivity_depth_predictiveness.tsv": {
     "files": [
-      "results/tables/evidence/controlled_sensitivity_depth_predictiveness.tsv"
+      "evidence/controlled_sensitivity_depth_predictiveness.tsv"
     ],
     "sha256": "27464f06b89aa5dab4708c374f54ce1b23e03f3b5c17ea0bea7d6b23513ae4c9",
     "rows": 3,
@@ -34,7 +34,7 @@
   },
   "S10_final_claim_profiles.tsv": {
     "files": [
-      "results/tables/evidence/final_claim_profiles.tsv"
+      "evidence/final_claim_profiles.tsv"
     ],
     "sha256": "b3c51ca8605d4670798a5bd88d12f128f5231129a63c278632b0740a8ac5182a",
     "rows": 14,
@@ -45,7 +45,7 @@
   },
   "S10_harmonized_grid.tsv": {
     "files": [
-      "results/tables/evidence/harmonized_grid.tsv"
+      "evidence/harmonized_grid.tsv"
     ],
     "sha256": "b91007aeb1213c97092e7d0289d5e28bcef8314d7abde1f96a5ea7091b605b58",
     "rows": 3024,
@@ -56,7 +56,7 @@
   },
   "S10_partial_conjunction_resolution.tsv": {
     "files": [
-      "results/tables/evidence/partial_conjunction_resolution.tsv"
+      "evidence/partial_conjunction_resolution.tsv"
     ],
     "sha256": "b209c50fd66898dd1a253ff3c1e5c604ece2914e7a76cbabcd2678beea984d3e",
     "rows": 6,
@@ -67,7 +67,7 @@
   },
   "S10_real_legacy_leave_one_summary.tsv": {
     "files": [
-      "results/tables/evidence/real_legacy_leave_one_summary.tsv"
+      "evidence/real_legacy_leave_one_summary.tsv"
     ],
     "sha256": "37f68c479999dc9994f90838b8067a85a9fd4c480a88bfe8c01b89a948de7608",
     "rows": 14,
@@ -78,7 +78,7 @@
   },
   "S10_real_patient_measurements.tsv": {
     "files": [
-      "data/processed/external_rna/patient_measurements.tsv"
+      "patient_measurements.tsv"
     ],
     "sha256": "1003b118fbe6654b7ea2a88b4b394b4b8124932f3ef1f433affec80442743008",
     "rows": 1512,
@@ -89,7 +89,7 @@
   },
   "S10_real_Q_claims_by_spec.tsv": {
     "files": [
-      "results/tables/evidence/real_Q_claims_by_spec.tsv"
+      "evidence/real_Q_claims_by_spec.tsv"
     ],
     "sha256": "00c55be00dd1b303de9b31061ae55d1b015f3de5ee99842d2085e9c28e51f042",
     "rows": 252,
@@ -100,7 +100,7 @@
   },
   "S10_retention_denominators.tsv": {
     "files": [
-      "results/tables/evidence/retention_denominators.tsv"
+      "evidence/retention_denominators.tsv"
     ],
     "sha256": "025d38edf8c33425374e190f9f53961fb4f2f10557e064d1f9c77132bbeb2016",
     "rows": 14,
@@ -111,7 +111,7 @@
   },
   "S10_seven_RMP_profiles.tsv": {
     "files": [
-      "results/tables/evidence/seven_RMP_profiles.tsv"
+      "evidence/seven_RMP_profiles.tsv"
     ],
     "sha256": "8afdcf08811d8b00cc80b4c9f5ceecb49f7c7c678d305e7c6798c38719709acb",
     "rows": 14,
@@ -122,7 +122,7 @@
   },
   "S10_table_A3_P_coverage_subsampling_stability.tsv": {
     "files": [
-      "results/tables/evidence/table_A3_P_coverage_subsampling_stability.tsv"
+      "evidence/table_A3_P_coverage_subsampling_stability.tsv"
     ],
     "sha256": "a1287396e173e4fa44720018410774cbfab91ed8aa7b81e32370e1f56722c659",
     "rows": 83,
@@ -133,7 +133,7 @@
   },
   "S10_table_B1_grid_reconciliation_exact.tsv": {
     "files": [
-      "results/tables/evidence/table_B1_grid_reconciliation_exact.tsv"
+      "evidence/table_B1_grid_reconciliation_exact.tsv"
     ],
     "sha256": "e5bd2e51ddabd41cbdb1b21b44aab2c22dadac4d33c6ff14550de9921446f722",
     "rows": 14,
@@ -144,7 +144,7 @@
   },
   "S10_world_level_rates_recomputed.tsv": {
     "files": [
-      "results/tables/evidence/world_level_rates_recomputed.tsv"
+      "evidence/world_level_rates_recomputed.tsv"
     ],
     "sha256": "889ebcf06989bc3d8aeb79b835210e0a35db2a1e65d3ccabd0fbf57b2aa7e580",
     "rows": 48,
@@ -155,7 +155,7 @@
   },
   "S1_bounded_donor_sensitivity.tsv": {
     "files": [
-      "results/tables/quality/bounded_donor_sensitivity.tsv"
+      "quality/bounded_donor_sensitivity.tsv"
     ],
     "sha256": "ea89b323e280880b2b92f270c370e0a6d96538dc83fb878ce30195a95446974f",
     "rows": 7,
@@ -166,7 +166,7 @@
   },
   "S1_cnmf_input_cell_counts.tsv": {
     "files": [
-      "results/tables/quality/cnmf_input_cell_counts.tsv"
+      "quality/cnmf_input_cell_counts.tsv"
     ],
     "sha256": "dc0f80088e175e129d4e90ca3483f6d95b2fe472fc400a590b7108c3a23bb3da",
     "rows": 69,
@@ -177,7 +177,7 @@
   },
   "S1_CNV_configurations_by_patient.tsv": {
     "files": [
-      "results/tables/quality/CNV_configurations_by_patient.tsv"
+      "quality/CNV_configurations_by_patient.tsv"
     ],
     "sha256": "44cb59a2199ccb049eb8af2e8da6485e953c84ebb6132912933b4a264a05406b",
     "rows": 18,
@@ -188,7 +188,7 @@
   },
   "S1_CNV_depth_associations.tsv": {
     "files": [
-      "results/tables/quality/CNV_depth_associations.tsv"
+      "quality/CNV_depth_associations.tsv"
     ],
     "sha256": "c8edbf496d34298150c5ce2576e366fe1dd19f209ec20e5eaaa5d027aeebffd3",
     "rows": 71,
@@ -199,7 +199,7 @@
   },
   "S1_CNV_identity_decision.json": {
     "files": [
-      "data/metadata/quality/CNV_identity_decision.json"
+      "metadata/quality/CNV_identity_decision.json"
     ],
     "sha256": "06dfc3b8456eb2be28a3018970eed783fff9ab47506747b0cde00ba15fc3c9df",
     "rows": "",
@@ -210,7 +210,7 @@
   },
   "S1_CNV_method_audit.tsv": {
     "files": [
-      "results/tables/quality/CNV_method_audit.tsv"
+      "quality/CNV_method_audit.tsv"
     ],
     "sha256": "c63f67ba1f887bb9aa16d815773e09e2bd1ecefb09bf8b9991ca64f7f83142e9",
     "rows": 13,
@@ -221,18 +221,18 @@
   },
   "S1_donor_mapping.tsv": {
     "files": [
-      "data/metadata/quality/source_mapping.tsv"
+      "metadata/quality/source_mapping.tsv"
     ],
     "sha256": "c801887ebe8ad5359dbbeebf4bbec37b0a197e25c05f1bf2709380e406cac83f",
     "rows": 8,
     "columns": 15,
-    "role": "Original GEO/specimen-to-P1\u2013P6 records; unresolved donor fields are preserved",
+    "role": "Original GEO/specimen-to-P1–P6 records; unresolved donor fields are preserved",
     "supplement": "S1;S3",
     "unit": "source specimen"
   },
   "S1_external_candidate_admission.tsv": {
     "files": [
-      "results/tables/quality/external_candidate_admission.tsv"
+      "quality/external_candidate_admission.tsv"
     ],
     "sha256": "89d02cc98df069c0d6650c2260cc592ee1a9c9c47e295c28274e285d03e73e55",
     "rows": 12,
@@ -243,7 +243,7 @@
   },
   "S2_annotation_theme_support.tsv": {
     "files": [
-      "results/tables/discovery/annotation_theme_support.tsv"
+      "annotation_theme_support.tsv"
     ],
     "sha256": "45a551ab0d2e016355b67864e5980afc93ff7d105864d544baca6f5f1f40e82c",
     "rows": 294,
@@ -254,7 +254,7 @@
   },
   "S2_candidate_rank_diagnostics.tsv": {
     "files": [
-      "results/tables/discovery/candidate_rank_diagnostics.tsv"
+      "candidate_rank_diagnostics.tsv"
     ],
     "sha256": "f41f16c4feb9775a920c277e7eee9dca7b216be7931ea25f4f81dc62d7c1c751",
     "rows": 18,
@@ -265,7 +265,7 @@
   },
   "S2_enrichment_resources.tsv": {
     "files": [
-      "results/tables/discovery/enrichment_resources.tsv"
+      "enrichment_resources.tsv"
     ],
     "sha256": "7af6a139675600a6321520e35b306103de803872104d527a57999433de7d4c39",
     "rows": 4,
@@ -276,7 +276,7 @@
   },
   "S2_formal_cnmf.tsv": {
     "files": [
-      "results/tables/discovery/formal_cnmf.tsv"
+      "formal_cnmf.tsv"
     ],
     "sha256": "37bc6e19626ab2f30f67816808553b4667696ef1bd429e4b4c1f13d312adce41",
     "rows": 3,
@@ -287,7 +287,7 @@
   },
   "S2_frozen_signatures.tsv": {
     "files": [
-      "results/tables/discovery/frozen_signatures.tsv"
+      "frozen_signatures.tsv"
     ],
     "sha256": "8a9a281bd2ec55d9984bb1ee502fe2b52740f7248db68a4a6054736cf3ef32ab",
     "rows": 1050,
@@ -298,8 +298,8 @@
   },
   "S2_ora_enrichment_all.tsv": {
     "files": [
-      "results/tables/discovery/ora_enrichment_all_part01.tsv",
-      "results/tables/discovery/ora_enrichment_all_part02.tsv"
+      "ora_enrichment_all_part01.tsv",
+      "ora_enrichment_all_part02.tsv"
     ],
     "sha256": "58ec1746ceab6903b1ebbd90c0a3f1aba875dc240e3c6bd8d086afe89354982d",
     "rows": 220626,
@@ -310,7 +310,7 @@
   },
   "S2_preranked_enrichment_all.tsv": {
     "files": [
-      "results/tables/discovery/preranked_enrichment_all.tsv"
+      "preranked_enrichment_all.tsv"
     ],
     "sha256": "a6a1b0b17d90c745dfaa851f01efbb358a770759e02f43bceb5758a5ed774b32",
     "rows": 32760,
@@ -321,7 +321,7 @@
   },
   "S2_program_annotation.tsv": {
     "files": [
-      "results/tables/discovery/program_annotation.tsv"
+      "program_annotation.tsv"
     ],
     "sha256": "fa85fea0aa58e69fb0068c18b7bb8e1549a16a2eac4a7c0497337abcbad5523f",
     "rows": 7,
@@ -332,7 +332,7 @@
   },
   "S2_shared_measured_gene_background.tsv": {
     "files": [
-      "results/tables/discovery/shared_measured_gene_background.tsv"
+      "shared_measured_gene_background.tsv"
     ],
     "sha256": "f81ca5dbdfa52b6d5550cca99307cf8807ec5bcd14d53c5a831a1d1d0b0a0105",
     "rows": 9,
@@ -343,7 +343,7 @@
   },
   "S3_all_80_pairs.tsv": {
     "files": [
-      "results/tables/discovery/all_80_pairs.tsv"
+      "all_80_pairs.tsv"
     ],
     "sha256": "6fbd8531a907373e3ee625cfb313da63b14cc327f3c11041fb47e4dd99953825",
     "rows": 80,
@@ -354,7 +354,7 @@
   },
   "S3_gene_overlap.tsv": {
     "files": [
-      "results/tables/discovery/gene_overlap.tsv"
+      "gene_overlap.tsv"
     ],
     "sha256": "6014a8f0659e669ced5405d13a0fa29e7fe30d50b3c8e44f77aad2a7be1e42a8",
     "rows": 98,
@@ -365,7 +365,7 @@
   },
   "S3_GSE160269_discovery_lineage.tsv": {
     "files": [
-      "data/metadata/discovery/GSE160269_lineage.tsv"
+      "metadata/discovery/GSE160269_lineage.tsv"
     ],
     "sha256": "2164c3fc15690d68cac262d5b4d11f1dce4ad4af5b4bcc04590457adf4368769",
     "rows": 60,
@@ -376,7 +376,7 @@
   },
   "S3_GSE188900_discovery_lineage.tsv": {
     "files": [
-      "data/metadata/discovery/GSE188900_lineage.tsv"
+      "metadata/discovery/GSE188900_lineage.tsv"
     ],
     "sha256": "99824dbb2666fd262cf886a2984bb919a0caeefc230b2bd1e8dd2611e9570782",
     "rows": 7,
@@ -387,7 +387,7 @@
   },
   "S3_LOPO.tsv": {
     "files": [
-      "results/tables/discovery/LOPO.tsv"
+      "LOPO.tsv"
     ],
     "sha256": "113ee85dd3564761086fbf30acce6f08b06b1bf03e022776d76ba9e4233d15c2",
     "rows": 663,
@@ -398,7 +398,7 @@
   },
   "S3_matching_margins.tsv": {
     "files": [
-      "results/tables/discovery/matching_margins.tsv"
+      "matching_margins.tsv"
     ],
     "sha256": "13766d5e26158fa7579a57bf3ea602d5e32b905a2c11c1ed3b8055a590371d1c",
     "rows": 7,
@@ -409,7 +409,7 @@
   },
   "S3_patient_score_correlations.tsv": {
     "files": [
-      "results/tables/external_rna/program_score_correlations.tsv"
+      "external_rna/program_score_correlations.tsv"
     ],
     "sha256": "e5958a3357b1576d07a8755e164f7f9823c5958f55bb46b649530fe8ab673f81",
     "rows": 196,
@@ -420,7 +420,7 @@
   },
   "S3_unit_level_contributions.tsv": {
     "files": [
-      "results/tables/discovery/unit_level_contributions.tsv"
+      "unit_level_contributions.tsv"
     ],
     "sha256": "8964ee55136208cc21f1bc43b030298ab59fed02bc46de00fa45e06b24de67cf",
     "rows": 663,
@@ -431,7 +431,7 @@
   },
   "S3_weighting_summary.tsv": {
     "files": [
-      "results/tables/discovery/weighting_summary.tsv"
+      "weighting_summary.tsv"
     ],
     "sha256": "2537688f4061f6b6716fb0282b2f2337145075741b36a4f2ac43a36bef46bfe8",
     "rows": 7,
@@ -442,7 +442,7 @@
   },
   "S4_GSE203067_author_subset_Q_summary.tsv": {
     "files": [
-      "results/tables/external_rna/GSE203067_author_subset_Q_summary.tsv"
+      "external_rna/GSE203067_author_subset_Q_summary.tsv"
     ],
     "sha256": "0aea2ec6f9368a3b343396f90653fe1d5f7d2bfc34a91e1dfd8443b8f31fbd3f",
     "rows": 14,
@@ -453,7 +453,7 @@
   },
   "S4_GSE203067_author_subset_retention.tsv": {
     "files": [
-      "results/tables/external_rna/GSE203067_author_subset_retention.tsv"
+      "external_rna/GSE203067_author_subset_retention.tsv"
     ],
     "sha256": "9a4eace083ce0e5b483379c3ae146887e7d9add8ef7053abe413f6a81db39f4a",
     "rows": 4,
@@ -464,7 +464,7 @@
   },
   "S4_original_expression_summary.tsv": {
     "files": [
-      "results/tables/external_rna/original_expression_summary.tsv"
+      "external_rna/original_expression_summary.tsv"
     ],
     "sha256": "24eb6a04ffcf4b7ba30106d1bd07575071a5b226022eef00844ad48d85968e1d",
     "rows": 28,
@@ -475,7 +475,7 @@
   },
   "S4_patient_expression.tsv": {
     "files": [
-      "results/tables/external_rna/patient_expression.tsv"
+      "external_rna/patient_expression.tsv"
     ],
     "sha256": "8ba6523d83cf86c905d04ea569dee644a6b341b9b71768cee222494e4f837650",
     "rows": 252,
@@ -486,7 +486,7 @@
   },
   "S4_patient_Q.tsv": {
     "files": [
-      "results/tables/external_rna/patient_Q.tsv"
+      "external_rna/patient_Q.tsv"
     ],
     "sha256": "8a485eb80bc3ee70d1eeca6af8b111e3ed3eb67e5952b4830e2136e043fe1398",
     "rows": 252,
@@ -497,7 +497,7 @@
   },
   "S4_patient_score_size_agreement.tsv": {
     "files": [
-      "results/tables/external_rna/patient_score_size_agreement.tsv"
+      "external_rna/patient_score_size_agreement.tsv"
     ],
     "sha256": "4cd23a21b8cddd075420a1c67a99312429f3eaa7e20796607df2367f6610111e",
     "rows": 14,
@@ -508,7 +508,7 @@
   },
   "S4_Q_summary.tsv": {
     "files": [
-      "results/tables/external_rna/Q_summary.tsv"
+      "external_rna/Q_summary.tsv"
     ],
     "sha256": "baefeaec9b6f92b1acfed471e29bc9698d190b87dc693872e6ab2b120ef637a9",
     "rows": 28,
@@ -519,7 +519,7 @@
   },
   "S4_QC.tsv": {
     "files": [
-      "results/tables/external_rna/QC.tsv"
+      "external_rna/QC.tsv"
     ],
     "sha256": "69e5847fbeb856753d9586edc9386da505402011dd74c24f6a7a58bd31784b29",
     "rows": 31,
@@ -530,7 +530,7 @@
   },
   "S4_QC_cohort_conditions.tsv": {
     "files": [
-      "results/tables/external_rna/QC_cohort_conditions.tsv"
+      "external_rna/QC_cohort_conditions.tsv"
     ],
     "sha256": "d9fa99da3340750863fed2438dbf5b96c8bbe60d1737d98693fad4b28346f0b6",
     "rows": 70,
@@ -541,7 +541,7 @@
   },
   "S5_ALL14_FROZEN_EVIDENCE_INPUT.tsv": {
     "files": [
-      "data/processed/evidence/frozen_program_evidence.tsv"
+      "frozen_program_evidence.tsv"
     ],
     "sha256": "f95846ef3209cd9396d43bd18eba9fa4a49986c802ebae347782a91aa888259f",
     "rows": 14,
@@ -552,18 +552,18 @@
   },
   "S5_ALL7_STRATEGY_COMPARISON.tsv": {
     "files": [
-      "results/tables/evidence/ALL7_STRATEGY_COMPARISON.tsv"
+      "evidence/ALL7_STRATEGY_COMPARISON.tsv"
     ],
     "sha256": "be8311c42b8aeefcb5ef2d68f9ec314dede9a83957f87b96d8e654e20c2fc40e",
     "rows": 448,
     "columns": 9,
-    "role": "Complete 56-cell claim ledger for each signature size and M1\u2013M4 strategy",
+    "role": "Complete 56-cell claim ledger for each signature size and M1–M4 strategy",
     "supplement": "S5",
     "unit": "evidence"
   },
   "S5_AUDIT_BRIDGE_RULES.json": {
     "files": [
-      "data/metadata/evidence/AUDIT_BRIDGE_RULES.json"
+      "metadata/evidence/AUDIT_BRIDGE_RULES.json"
     ],
     "sha256": "a414743d675dd734257263c57844b42e00a02e37828874e47ad442d0c2a742e3",
     "rows": "",
@@ -574,7 +574,7 @@
   },
   "S5_COORDINATION_SUBCLAIM_RESULTS.tsv": {
     "files": [
-      "results/tables/evidence/COORDINATION_SUBCLAIM_RESULTS.tsv"
+      "evidence/COORDINATION_SUBCLAIM_RESULTS.tsv"
     ],
     "sha256": "0553323321b68cbf9c72861f5f6fe518a2b8d91519e2a2152843c5229102955a",
     "rows": 140,
@@ -585,7 +585,7 @@
   },
   "S5_EDSC_threshold_sensitivity.tsv": {
     "files": [
-      "results/tables/evidence/EDSC_threshold_sensitivity.tsv"
+      "evidence/EDSC_threshold_sensitivity.tsv"
     ],
     "sha256": "14c6d0589e9caefe716d63c47f482fd0f22a5d37589cd2653b9043e52a7e65e8",
     "rows": 420,
@@ -596,7 +596,7 @@
   },
   "S5_EMPIRICAL_VS_GENERIC_BOUNDARIES.tsv": {
     "files": [
-      "results/tables/evidence/EMPIRICAL_VS_GENERIC_BOUNDARIES.tsv"
+      "evidence/EMPIRICAL_VS_GENERIC_BOUNDARIES.tsv"
     ],
     "sha256": "f6ae4977dd827a767195a1e7d32adf09588bd5cc726f12398c5c443362709cd7",
     "rows": 672,
@@ -607,7 +607,7 @@
   },
   "S5_framework_ablation.tsv": {
     "files": [
-      "results/tables/evidence/framework_ablation.tsv"
+      "evidence/framework_ablation.tsv"
     ],
     "sha256": "89f9a37ea75046647164153feca98d011fe01209c6b1d41f266aa8334a1988c2",
     "rows": 12,
@@ -618,7 +618,7 @@
   },
   "S5_framework_leave_one_domain_out.tsv": {
     "files": [
-      "results/tables/evidence/framework_leave_one_domain_out.tsv"
+      "evidence/framework_leave_one_domain_out.tsv"
     ],
     "sha256": "02abb928aecc146b7109f7b81f69f87a1ce305358300a4b0d107418175af2c35",
     "rows": 672,
@@ -629,7 +629,7 @@
   },
   "S5_profiles.tsv": {
     "files": [
-      "data/processed/evidence/frozen_program_evidence.tsv"
+      "frozen_program_evidence.tsv"
     ],
     "sha256": "f95846ef3209cd9396d43bd18eba9fa4a49986c802ebae347782a91aa888259f",
     "rows": 14,
@@ -640,18 +640,18 @@
   },
   "S5_PROGRAM_STRATEGY_COUNTS.tsv": {
     "files": [
-      "results/tables/evidence/PROGRAM_STRATEGY_COUNTS.tsv"
+      "evidence/PROGRAM_STRATEGY_COUNTS.tsv"
     ],
     "sha256": "f60b248b2123636778a429a374d8c8e8f373a3eb128958de4cad17c13ddf19d3",
     "rows": 56,
     "columns": 8,
-    "role": "M1\u2013M4 claim-state counts at each signature size",
+    "role": "M1–M4 claim-state counts at each signature size",
     "supplement": "S5",
     "unit": "evidence"
   },
   "S5_recomputed_audit_bridge.tsv": {
     "files": [
-      "results/tables/evidence/recomputed_audit_bridge.tsv"
+      "evidence/recomputed_audit_bridge.tsv"
     ],
     "sha256": "8c13658be122bf97626edab3b6f50ed12b7fe0db3674b8787a14ba3ac10214ba",
     "rows": 14,
@@ -662,7 +662,7 @@
   },
   "S5_STAGE3_FULL_ENDPOINTS_REUSED.tsv": {
     "files": [
-      "data/processed/evidence/technical_perturbation_endpoints.tsv"
+      "technical_perturbation_endpoints.tsv"
     ],
     "sha256": "757fd6b1b4be196753c1699e852d5fa824d7e053ddd9f26b9bb3e031ad4f14ab",
     "rows": 1008,
@@ -673,7 +673,7 @@
   },
   "S5_TECHNICAL_CONDITION_SOURCE_DATA.tsv": {
     "files": [
-      "results/tables/evidence/TECHNICAL_CONDITION_SOURCE_DATA.tsv"
+      "evidence/TECHNICAL_CONDITION_SOURCE_DATA.tsv"
     ],
     "sha256": "90c275283ac6c116d471d630d6c961f2f3748ee4c50d940c5700e54450a0b5d6",
     "rows": 98,
@@ -684,7 +684,7 @@
   },
   "S6_bulk_context.tsv": {
     "files": [
-      "results/tables/tissue_rna/bulk_context.tsv"
+      "tissue_rna/bulk_context.tsv"
     ],
     "sha256": "7b67ab92a15ff24669c030aa473561699a83236426ad7ddd0afe9be7ebe6bce4",
     "rows": 20,
@@ -695,7 +695,7 @@
   },
   "S6_bulk_context_gene_overlap.tsv": {
     "files": [
-      "results/tables/tissue_rna/bulk_context_gene_overlap.tsv"
+      "tissue_rna/bulk_context_gene_overlap.tsv"
     ],
     "sha256": "7e2b9391219f7e67258e0e8c7aea5fb947ba716fdeacf35225c82adc8a2d070c",
     "rows": 6,
@@ -706,18 +706,18 @@
   },
   "S6_bulk_paired_effects.tsv": {
     "files": [
-      "results/tables/tissue_rna/bulk_paired_effects.tsv"
+      "tissue_rna/bulk_paired_effects.tsv"
     ],
     "sha256": "3fcd55058fe274b777cf4d44ca82b9bbdb2fc669ab8667bdadaa8d37c8522259",
     "rows": 7,
     "columns": 10,
-    "role": "Seven-program paired bulk tumor\u2013adjacent differences with separate BH7",
+    "role": "Seven-program paired bulk tumor–adjacent differences with separate BH7",
     "supplement": "S6",
     "unit": "tissue_rna"
   },
   "S6_bulk_patient_scores.tsv": {
     "files": [
-      "data/processed/tissue_rna/bulk_patient_scores.tsv"
+      "tissue_rna/bulk_patient_scores.tsv"
     ],
     "sha256": "642cb2e98b090acaecce01ecf50b1efcd35d2c480970801c56eb20a2c459b046",
     "rows": 179,
@@ -728,7 +728,7 @@
   },
   "S6_bulk_subseries_counts.tsv": {
     "files": [
-      "results/tables/tissue_rna/bulk_subseries_counts.tsv"
+      "tissue_rna/bulk_subseries_counts.tsv"
     ],
     "sha256": "429026bb71f954cbe218b10add9d0398657ba7e50aefc4c7ff78890ad98ff58f",
     "rows": 2,
@@ -739,7 +739,7 @@
   },
   "S6_clinical_endpoints.tsv": {
     "files": [
-      "results/tables/tissue_rna/clinical_endpoints.tsv"
+      "tissue_rna/clinical_endpoints.tsv"
     ],
     "sha256": "e649c9cfd2912205107d23f5ed4e29805b4d4417a72da710b10c713eacfeb0aa",
     "rows": 28,
@@ -750,7 +750,7 @@
   },
   "S6_complete_pathology_family_sensitivity.tsv": {
     "files": [
-      "results/tables/tissue_rna/complete_pathology_family_sensitivity.tsv"
+      "tissue_rna/complete_pathology_family_sensitivity.tsv"
     ],
     "sha256": "3a845c8213980997bf4d635e3bbc63bbb92935906ae052a077a6e444228c3d51",
     "rows": 14,
@@ -761,7 +761,7 @@
   },
   "S6_context_gene_sets.tsv": {
     "files": [
-      "data/metadata/tissue_rna/context_gene_sets.tsv"
+      "metadata/tissue_rna/context_gene_sets.tsv"
     ],
     "sha256": "3e64e957ff03086e8e39b1a1d4bd93618ddb2afb3484d973f4a5c0c3654bfcb8",
     "rows": 63,
@@ -772,7 +772,7 @@
   },
   "S6_fitted_state_model_diagnostics.tsv": {
     "files": [
-      "results/tables/tissue_rna/fitted_state_model_diagnostics.tsv"
+      "tissue_rna/fitted_state_model_diagnostics.tsv"
     ],
     "sha256": "a68baf0f387418b76051035499d11fde3b487a8b70802a4114aa860bfc0b46e1",
     "rows": 14,
@@ -783,7 +783,7 @@
   },
   "S6_LOPO_state_slopes.tsv": {
     "files": [
-      "results/tables/tissue_rna/LOPO_state_slopes.tsv"
+      "tissue_rna/LOPO_state_slopes.tsv"
     ],
     "sha256": "e2197093c135e111380d6389b0742206114707dd0a9535183b3a1235ea259537",
     "rows": 196,
@@ -794,7 +794,7 @@
   },
   "S6_ordered_state_models.tsv": {
     "files": [
-      "results/tables/tissue_rna/ordered_state_models.tsv"
+      "tissue_rna/ordered_state_models.tsv"
     ],
     "sha256": "dc7c76e74fb171b8787773b09af5f7ee00b1cfd23336751b01ff94cfa6f37d0f",
     "rows": 14,
@@ -805,7 +805,7 @@
   },
   "S6_OS_Cox_models.tsv": {
     "files": [
-      "results/tables/tissue_rna/OS_Cox_models.tsv"
+      "tissue_rna/OS_Cox_models.tsv"
     ],
     "sha256": "acfebc01e975d44e22ab1aa03d1341450f14704adf00a40525bc16b415b599f0",
     "rows": 14,
@@ -816,7 +816,7 @@
   },
   "S6_paired_state_contrasts.tsv": {
     "files": [
-      "results/tables/tissue_rna/paired_state_contrasts.tsv"
+      "tissue_rna/paired_state_contrasts.tsv"
     ],
     "sha256": "4e965bf6ffc663f19c0cd62a509c7f48fb122e794601cd081983cd7dbf508434",
     "rows": 42,
@@ -827,7 +827,7 @@
   },
   "S6_patient_state_scores.tsv": {
     "files": [
-      "data/processed/tissue_rna/patient_state_scores.tsv"
+      "tissue_rna/patient_state_scores.tsv"
     ],
     "sha256": "3d7320852c6cfb8e80da48ecbdba27bbd36ca7002dab0772c9eebc99780a1d86",
     "rows": 476,
@@ -838,7 +838,7 @@
   },
   "S6_state_counts.tsv": {
     "files": [
-      "results/tables/tissue_rna/state_counts.tsv"
+      "tissue_rna/state_counts.tsv"
     ],
     "sha256": "6d67e2a37105d4bd610d46061fb040d6c0acc5171ed0bb21399102f0e576692d",
     "rows": 3,
@@ -849,7 +849,7 @@
   },
   "S7_cross_cohort_gene_concordance.tsv": {
     "files": [
-      "results/tables/proteomics/cross_cohort_gene_concordance.tsv"
+      "proteomics/cross_cohort_gene_concordance.tsv"
     ],
     "sha256": "f798a6ae4f36601026fb81c0f28f7390cfbfbd240d636dabd6e4ef0fdf12fe33",
     "rows": 28,
@@ -860,7 +860,7 @@
   },
   "S7_cross_cohort_gene_effects.tsv": {
     "files": [
-      "results/tables/proteomics/cross_cohort_gene_effects.tsv"
+      "proteomics/cross_cohort_gene_effects.tsv"
     ],
     "sha256": "7f6b5f3c8078764b3cb51d921e0063d9ac96be0112c45785e66e730bbbbbcb61",
     "rows": 230,
@@ -871,7 +871,7 @@
   },
   "S7_Liu_gene_effects.tsv": {
     "files": [
-      "results/tables/proteomics/Liu_gene_effects.tsv"
+      "proteomics/Liu_gene_effects.tsv"
     ],
     "sha256": "9f196ff3c5ad265b95c3f6d8d21aeac9c0f807b6787d6cf790f58eb2c20b0fbe",
     "rows": 1050,
@@ -882,7 +882,7 @@
   },
   "S7_Liu_mixed_directions.tsv": {
     "files": [
-      "results/tables/proteomics/Liu_mixed_directions.tsv"
+      "proteomics/Liu_mixed_directions.tsv"
     ],
     "sha256": "0bfb4330a1d8b84091a2fb5cc7737767e226df80a0b2462858a74d993aa4ae82",
     "rows": 28,
@@ -893,7 +893,7 @@
   },
   "S7_paired_proteomic_scores.tsv": {
     "files": [
-      "data/processed/proteomics/paired_proteomic_scores.tsv"
+      "proteomics/paired_proteomic_scores.tsv"
     ],
     "sha256": "64e6273725c98b9a44571d6e4645ba3be338e9f09b6232a1581f6d1c7b2a3b2a",
     "rows": 1736,
@@ -904,7 +904,7 @@
   },
   "S7_proteomic_contrasts.tsv": {
     "files": [
-      "results/tables/proteomics/proteomic_contrasts.tsv"
+      "proteomics/proteomic_contrasts.tsv"
     ],
     "sha256": "5fbe160173e4557d025b2173eb795f4c7714ce53f322c38addb61db00de3f3e3",
     "rows": 21,
@@ -915,7 +915,7 @@
   },
   "S7_Zhao_gene_results.tsv": {
     "files": [
-      "results/tables/proteomics/Zhao_gene_results.tsv"
+      "proteomics/Zhao_gene_results.tsv"
     ],
     "sha256": "bd8a73fcbb3179011dd28d44abd73f163e9817a7df85e6f76e369757164db843",
     "rows": 1050,
@@ -926,18 +926,18 @@
   },
   "S7_Zhao_program_coverage.tsv": {
     "files": [
-      "results/tables/proteomics/Zhao_program_coverage.tsv"
+      "proteomics/Zhao_program_coverage.tsv"
     ],
     "sha256": "a96eff75fac4a5fe5427e0d8670bb9e06fbad9b79e51679a219aaed0c81cd19f",
     "rows": 14,
     "columns": 27,
-    "role": "Second-cohort coverage and actual RNA\u2013protein concordance results for both sizes",
+    "role": "Second-cohort coverage and actual RNA–protein concordance results for both sizes",
     "supplement": "S7",
     "unit": "proteomics"
   },
   "S8_PDO_day15_exact.tsv": {
     "files": [
-      "results/tables/pdo/PDO_day15_exact.tsv"
+      "pdo/PDO_day15_exact.tsv"
     ],
     "sha256": "6fbf127519833db1a03d7b3e815d03f37edc32faede9acd7e060bd8081fd0c49",
     "rows": 56,
@@ -948,7 +948,7 @@
   },
   "S8_PDO_day15_membership_scores.tsv": {
     "files": [
-      "data/processed/pdo/day15_membership_scores.tsv"
+      "pdo/day15_membership_scores.tsv"
     ],
     "sha256": "c505399c299ab86eced9ec2b67e2d6b53a4eed590aea7a346adee8db6a58ff7b",
     "rows": 15,
@@ -959,7 +959,7 @@
   },
   "S8_PDO_day15_source_wells.tsv": {
     "files": [
-      "data/processed/pdo/day15_source_wells.tsv"
+      "pdo/day15_source_wells.tsv"
     ],
     "sha256": "a41305057d0726ee1bd841f6fc9327bd97c57f45b71a4017bf4d457a7631aa9e",
     "rows": 144,
@@ -970,7 +970,7 @@
   },
   "S8_PDO_exact_results.tsv": {
     "files": [
-      "results/tables/pdo/PDO_exact_results.tsv"
+      "pdo/PDO_exact_results.tsv"
     ],
     "sha256": "3aef7a86a5a68f942149daac1b9c77ff9c7b651eabbd3da0e91763a458f23e86",
     "rows": 120,
@@ -981,7 +981,7 @@
   },
   "S8_PDO_IFN_incremental.tsv": {
     "files": [
-      "results/tables/pdo/PDO_IFN_incremental.tsv"
+      "pdo/PDO_IFN_incremental.tsv"
     ],
     "sha256": "1f8945521062b56fcf58e75a8cb7830c057d919f5e8997b2ddfbc8ed0234f7af",
     "rows": 12,
@@ -992,7 +992,7 @@
   },
   "S8_PDO_patient_and_batch.tsv": {
     "files": [
-      "data/metadata/pdo/patient_and_batch.tsv"
+      "metadata/pdo/patient_and_batch.tsv"
     ],
     "sha256": "3bda74e4ed50c31c9f5a6bd266b31a0d51c8747acb4e71c5cbc4299bda3ed186",
     "rows": 10,
@@ -1003,7 +1003,7 @@
   },
   "S8_PDO_public_dose_wells.tsv": {
     "files": [
-      "data/processed/pdo/dose_wells.tsv"
+      "pdo/dose_wells.tsv"
     ],
     "sha256": "80897e71a4b3b73922812159ba2303c3ed89fe95f9688e625d03dd7e9fb5e8c0",
     "rows": 240,
@@ -1014,7 +1014,7 @@
   },
   "S8_PDO_robustness_L2O.tsv": {
     "files": [
-      "results/tables/pdo/PDO_robustness_L2O.tsv"
+      "pdo/PDO_robustness_L2O.tsv"
     ],
     "sha256": "1d5aacfbb14ed0ff79409e42ebd4f57416e0b6616ba398de35f477ce750b5a9f",
     "rows": 180,
@@ -1025,7 +1025,7 @@
   },
   "S8_PDO_robustness_LOO.tsv": {
     "files": [
-      "results/tables/pdo/PDO_robustness_LOO.tsv"
+      "pdo/PDO_robustness_LOO.tsv"
     ],
     "sha256": "6b5470a5ffdccc22f6137d8d1191152b4c5df7f345b0332d07797416a0795ed1",
     "rows": 200,
@@ -1036,7 +1036,7 @@
   },
   "S8_PDO_robustness_WT_LOO.tsv": {
     "files": [
-      "results/tables/pdo/PDO_robustness_WT_LOO.tsv"
+      "pdo/PDO_robustness_WT_LOO.tsv"
     ],
     "sha256": "8cdc196ac1b67cda510c9e68a7b07d10f6537b7f38b2f5332bd847baa2094096",
     "rows": 160,
@@ -1047,7 +1047,7 @@
   },
   "S8_PDO_scores_endpoints.tsv": {
     "files": [
-      "data/processed/pdo/scores_endpoints.tsv"
+      "pdo/scores_endpoints.tsv"
     ],
     "sha256": "3a30b6494b81ce7d511ef2955c1c993b72786c39f126344644d85f51acd73e03",
     "rows": 10,
@@ -1058,7 +1058,7 @@
   },
   "S8_PDO_standard_control_gene_membership.tsv": {
     "files": [
-      "data/metadata/pdo/control_gene_membership.tsv"
+      "metadata/pdo/control_gene_membership.tsv"
     ],
     "sha256": "844b9cf5de619db444353670cdf6ffe7e5d3eb9a85ab2afcb027f9d9c07a8288",
     "rows": 571,
@@ -1069,7 +1069,7 @@
   },
   "S9_overlap_gene_background.tsv": {
     "files": [
-      "data/metadata/reference_programs/measured_background.tsv"
+      "metadata/reference_programs/measured_background.tsv"
     ],
     "sha256": "d7de7aba09791d48c365e6aca8854679ae891da6509cb98274435c68b1bd6d1c",
     "rows": 16131,
@@ -1080,7 +1080,7 @@
   },
   "S9_published_program_overlap.tsv": {
     "files": [
-      "results/tables/reference_programs/published_program_overlap.tsv"
+      "reference_programs/published_program_overlap.tsv"
     ],
     "sha256": "aed154e2d2cfe13167f23ddc7222d15d2b44e1e4ceb662b8c1a774344b878987",
     "rows": 686,
@@ -1091,7 +1091,7 @@
   },
   "discovery/GSE160269/cell_program_usage_normalized.tsv": {
     "files": [
-      "data/processed/discovery/GSE160269/cell_program_usage_normalized.tsv"
+      "discovery/GSE160269/cell_program_usage_normalized.tsv"
     ],
     "sha256": "6dce0667e7c395b23a58aec4c3910c90805b4569222511ceb553f383e1eacfa8",
     "rows": 44547,
@@ -1102,7 +1102,7 @@
   },
   "discovery/GSE160269/cell_source_labels.tsv": {
     "files": [
-      "data/processed/discovery/GSE160269/cell_source_labels.tsv"
+      "discovery/GSE160269/cell_source_labels.tsv"
     ],
     "sha256": "695a515af146c42bae98aa4bb4ad179a8a16f1ac1c4e6289406cae4a08145968",
     "rows": 44547,
@@ -1113,7 +1113,7 @@
   },
   "discovery/GSE160269/density_threshold_audit.tsv": {
     "files": [
-      "data/processed/discovery/GSE160269/density_threshold_audit.tsv"
+      "discovery/GSE160269/density_threshold_audit.tsv"
     ],
     "sha256": "0a50510b6c016d9647896dc52d475bfccdc59eb2224c0864813167cad6d7c82e",
     "rows": 3,
@@ -1124,7 +1124,7 @@
   },
   "discovery/GSE160269/exact_configuration.json": {
     "files": [
-      "data/processed/discovery/GSE160269/exact_configuration.json"
+      "discovery/GSE160269/exact_configuration.json"
     ],
     "sha256": "38905a55f94de73bd557377c12412e71050427a0c9c963dd352f54226b6e93df",
     "rows": "",
@@ -1135,7 +1135,7 @@
   },
   "discovery/GSE160269/formal_cnmf_metrics.tsv": {
     "files": [
-      "data/processed/discovery/GSE160269/formal_cnmf_metrics.tsv"
+      "discovery/GSE160269/formal_cnmf_metrics.tsv"
     ],
     "sha256": "1ffcffd07877223798ff197993ba4e09bb01fe8e89768f358976b588f5d3bc55",
     "rows": 1,
@@ -1146,7 +1146,7 @@
   },
   "discovery/GSE160269/gene_program_scores.tsv": {
     "files": [
-      "data/processed/discovery/GSE160269/gene_program_scores.tsv"
+      "discovery/GSE160269/gene_program_scores.tsv"
     ],
     "sha256": "52ddd5b3486e4380c6530672a44de2d2ac9ed92ec6e50afbc3b319b870dc1b24",
     "rows": 17012,
@@ -1157,7 +1157,7 @@
   },
   "discovery/GSE160269/gene_program_spectra.tsv": {
     "files": [
-      "data/processed/discovery/GSE160269/gene_program_spectra.tsv"
+      "discovery/GSE160269/gene_program_spectra.tsv"
     ],
     "sha256": "6f529ab0feb0378763aa24b09e17514cc4a883fe73d4708fcd3670737f07c19f",
     "rows": 17012,
@@ -1168,7 +1168,7 @@
   },
   "discovery/GSE160269/gene_symbol_map.tsv": {
     "files": [
-      "data/processed/discovery/GSE160269/gene_symbol_map.tsv"
+      "discovery/GSE160269/gene_symbol_map.tsv"
     ],
     "sha256": "59aa0741f0b0bb191a959bda9ffd5b1e28c3787788892848966346d9bf8c76c7",
     "rows": 17012,
@@ -1179,7 +1179,7 @@
   },
   "discovery/GSE160269/program_qc_flags.tsv": {
     "files": [
-      "data/processed/discovery/GSE160269/program_qc_flags.tsv"
+      "discovery/GSE160269/program_qc_flags.tsv"
     ],
     "sha256": "a3f3c0ffe5dd4845d7471cef207973b91d387282ee378803608b57594115869e",
     "rows": 10,
@@ -1190,7 +1190,7 @@
   },
   "discovery/GSE188900/cell_program_usage_normalized.tsv": {
     "files": [
-      "data/processed/discovery/GSE188900/cell_program_usage_normalized.tsv"
+      "discovery/GSE188900/cell_program_usage_normalized.tsv"
     ],
     "sha256": "06f6c2eb169d843e60dff1be14cf04b9eb7888bf45077f98bc04f443bc4bdfb9",
     "rows": 6801,
@@ -1201,7 +1201,7 @@
   },
   "discovery/GSE188900/cell_source_labels.tsv": {
     "files": [
-      "data/processed/discovery/GSE188900/cell_source_labels.tsv"
+      "discovery/GSE188900/cell_source_labels.tsv"
     ],
     "sha256": "c31f0a6487870f26884cb469cd28b20007dbd332f124ed2a4b11b189a147e1d0",
     "rows": 6801,
@@ -1212,7 +1212,7 @@
   },
   "discovery/GSE188900/density_threshold_audit.tsv": {
     "files": [
-      "data/processed/discovery/GSE188900/density_threshold_audit.tsv"
+      "discovery/GSE188900/density_threshold_audit.tsv"
     ],
     "sha256": "041dc797239b1b1909512d352b67be0876c82a47d66080b7a43adc948cfbd4f8",
     "rows": 3,
@@ -1223,7 +1223,7 @@
   },
   "discovery/GSE188900/exact_configuration.json": {
     "files": [
-      "data/processed/discovery/GSE188900/exact_configuration.json"
+      "discovery/GSE188900/exact_configuration.json"
     ],
     "sha256": "b8961fc89d6f76e3cdc158ca00f42951ecd1589a641ef31870e8f890a1edccc4",
     "rows": "",
@@ -1234,7 +1234,7 @@
   },
   "discovery/GSE188900/formal_cnmf_metrics.tsv": {
     "files": [
-      "data/processed/discovery/GSE188900/formal_cnmf_metrics.tsv"
+      "discovery/GSE188900/formal_cnmf_metrics.tsv"
     ],
     "sha256": "bbe72b114fa4b334f40d3292541f60b5f2221729e52c518d8f799b6736e8e914",
     "rows": 1,
@@ -1245,7 +1245,7 @@
   },
   "discovery/GSE188900/gene_program_scores.tsv": {
     "files": [
-      "data/processed/discovery/GSE188900/gene_program_scores.tsv"
+      "discovery/GSE188900/gene_program_scores.tsv"
     ],
     "sha256": "eab2b96037be51fae2e78280442b0a560785a63f10f544620a831b6680cadf9b",
     "rows": 32738,
@@ -1256,7 +1256,7 @@
   },
   "discovery/GSE188900/gene_program_spectra.tsv": {
     "files": [
-      "data/processed/discovery/GSE188900/gene_program_spectra.tsv"
+      "discovery/GSE188900/gene_program_spectra.tsv"
     ],
     "sha256": "3ae5eea6bf0fce894a0a5ec6f53e4a5aad1741cfdae793dfe157af2bdd193b67",
     "rows": 32738,
@@ -1267,7 +1267,7 @@
   },
   "discovery/GSE188900/gene_symbol_map.tsv": {
     "files": [
-      "data/processed/discovery/GSE188900/gene_symbol_map.tsv"
+      "discovery/GSE188900/gene_symbol_map.tsv"
     ],
     "sha256": "1e043823c13f6d366cc0aff82e02a3586c998b950679d06cc932d4ffefa2eba6",
     "rows": 32738,
@@ -1278,7 +1278,7 @@
   },
   "discovery/GSE188900/program_qc_flags.tsv": {
     "files": [
-      "data/processed/discovery/GSE188900/program_qc_flags.tsv"
+      "discovery/GSE188900/program_qc_flags.tsv"
     ],
     "sha256": "edad3dd4b25bafecbfa0ab572eeb8ea7a9cc22e9ebe96e6b4b841a1752c30adf",
     "rows": 8,
@@ -1289,7 +1289,7 @@
   },
   "discovery/k_selection_metrics.tsv": {
     "files": [
-      "data/processed/discovery/k_selection_metrics.tsv"
+      "discovery/k_selection_metrics.tsv"
     ],
     "sha256": "a5806b0248cc09cce0ea0bc37303017d10dc3a21012b389e9ef970ce432e1995",
     "rows": 18,
@@ -1300,7 +1300,7 @@
   },
   "second_proteome/concordance.tsv": {
     "files": [
-      "data/processed/second_proteome/concordance.tsv"
+      "second_proteome/concordance.tsv"
     ],
     "sha256": "7dac85f89f2bb1a88ebbb0e752b9e048538b5bb79f367ed62bf9825918c98888",
     "rows": 42,
@@ -1311,7 +1311,7 @@
   },
   "second_proteome/coverage.tsv": {
     "files": [
-      "data/processed/second_proteome/coverage.tsv"
+      "second_proteome/coverage.tsv"
     ],
     "sha256": "b15a9a51bd82859809728c71ffe4632e3d866a94dbad0b53f7629ed5ddd0968d",
     "rows": 14,
@@ -1322,7 +1322,7 @@
   },
   "second_proteome/lopo.tsv": {
     "files": [
-      "data/processed/second_proteome/lopo.tsv"
+      "second_proteome/lopo.tsv"
     ],
     "sha256": "79be87055c45ae6e7fb2cf992833b75638622091d4197f233285d2d722a88de2",
     "rows": 2436,
@@ -1333,7 +1333,7 @@
   },
   "second_proteome/matched_null_design.tsv": {
     "files": [
-      "data/processed/second_proteome/matched_null_design.tsv"
+      "second_proteome/matched_null_design.tsv"
     ],
     "sha256": "b20b2cd7ca9c9122beddf7fff600fe20b908a63b10c8232cc1abd3bd8ae78f09",
     "rows": 270,
@@ -1344,7 +1344,7 @@
   },
   "second_proteome/matched_null_draws.tsv": {
     "files": [
-      "data/processed/second_proteome/matched_null_draws.tsv"
+      "second_proteome/matched_null_draws.tsv"
     ],
     "sha256": "a518e7a8819a05af8a817925931f5b7bcc6d4e6427d0fd2ee955b45bd642e077",
     "rows": 28000,
@@ -1355,7 +1355,7 @@
   },
   "second_proteome/matched_null_gene_features.tsv": {
     "files": [
-      "data/processed/second_proteome/matched_null_gene_features.tsv"
+      "second_proteome/matched_null_gene_features.tsv"
     ],
     "sha256": "a6a5134d51fc89441c0bdb3649fd1f9d8f7746ffac4745be20d8bd10002826a6",
     "rows": 19751,
@@ -1366,7 +1366,7 @@
   },
   "second_proteome/patient_scores.tsv": {
     "files": [
-      "data/processed/second_proteome/patient_scores.tsv"
+      "second_proteome/patient_scores.tsv"
     ],
     "sha256": "24747adcd82ca315c684bd0e93e7aba450eff7334f0f9856a8b24796810ee478",
     "rows": 1680,
@@ -1377,7 +1377,7 @@
   },
   "second_proteome/sensitivity.tsv": {
     "files": [
-      "data/processed/second_proteome/sensitivity.tsv"
+      "second_proteome/sensitivity.tsv"
     ],
     "sha256": "d243b1f3213a65ad2565cfd71dd7dd6b816e1043e56168ca67614009070a4d0c",
     "rows": 112,
@@ -1388,7 +1388,7 @@
   },
   "consensus_rank_all_genes.tsv": {
     "files": [
-      "data/processed/signatures/consensus_rank_all_genes.tsv"
+      "signatures/consensus_rank_all_genes.tsv"
     ],
     "sha256": "1a174a6de681a0bf26b1eb531efd4b098590d596fe38e3e974482f0ee81460d3",
     "rows": 113001,
@@ -1399,7 +1399,7 @@
   },
   "context_gene_sets_original.tsv": {
     "files": [
-      "data/metadata/context_gene_sets_original.tsv"
+      "metadata/context_gene_sets_original.tsv"
     ],
     "sha256": "ac7b88f0bc969358b936b8a9beb61c756cc943fd094a381f6812cc7629e77f84",
     "rows": 63,
@@ -1410,7 +1410,7 @@
   },
   "RMP_C01_signature_top100.txt": {
     "files": [
-      "data/processed/signatures/RMP_C01_signature_top100.txt"
+      "signatures/RMP_C01_signature_top100.txt"
     ],
     "sha256": "33dfc36891d823adcdd949363be0ea6d17f2369d73544c356c7aa633e0d0e572",
     "rows": "",
@@ -1421,7 +1421,7 @@
   },
   "RMP_C01_signature_top50.txt": {
     "files": [
-      "data/processed/signatures/RMP_C01_signature_top50.txt"
+      "signatures/RMP_C01_signature_top50.txt"
     ],
     "sha256": "9a6bda11bfe83300f43396531ef356a7f9d66fc41388685e46f6c57f4593483c",
     "rows": "",
@@ -1432,7 +1432,7 @@
   },
   "RMP_C02_signature_top100.txt": {
     "files": [
-      "data/processed/signatures/RMP_C02_signature_top100.txt"
+      "signatures/RMP_C02_signature_top100.txt"
     ],
     "sha256": "6376a19eb77b1d06133353a97b1e2e93146060b9d2070b2d5330e645dab3115b",
     "rows": "",
@@ -1443,7 +1443,7 @@
   },
   "RMP_C02_signature_top50.txt": {
     "files": [
-      "data/processed/signatures/RMP_C02_signature_top50.txt"
+      "signatures/RMP_C02_signature_top50.txt"
     ],
     "sha256": "b087abaf9504a70604698ac88f8576814536781e7f051bd343f40e97e04d5aeb",
     "rows": "",
@@ -1454,7 +1454,7 @@
   },
   "RMP_C03_signature_top100.txt": {
     "files": [
-      "data/processed/signatures/RMP_C03_signature_top100.txt"
+      "signatures/RMP_C03_signature_top100.txt"
     ],
     "sha256": "51a3c5ce2b738ea6c28768b54892f8eb551b69b4d46e4fe9babed8f845489bb4",
     "rows": "",
@@ -1465,7 +1465,7 @@
   },
   "RMP_C03_signature_top50.txt": {
     "files": [
-      "data/processed/signatures/RMP_C03_signature_top50.txt"
+      "signatures/RMP_C03_signature_top50.txt"
     ],
     "sha256": "302dd36925018d1e843c0333d2921063116cba24f8af69a7bb843ee78b4e86e2",
     "rows": "",
@@ -1476,7 +1476,7 @@
   },
   "RMP_C04_signature_top100.txt": {
     "files": [
-      "data/processed/signatures/RMP_C04_signature_top100.txt"
+      "signatures/RMP_C04_signature_top100.txt"
     ],
     "sha256": "6b7704039a02672ed8044ed5f1a15d9913bde7ae0cf447e48f29ba9e42bf7524",
     "rows": "",
@@ -1487,7 +1487,7 @@
   },
   "RMP_C04_signature_top50.txt": {
     "files": [
-      "data/processed/signatures/RMP_C04_signature_top50.txt"
+      "signatures/RMP_C04_signature_top50.txt"
     ],
     "sha256": "a455a4ca6bde9dc4c68b250c60f6c27821f857ee263d5f7e438fd77826960207",
     "rows": "",
@@ -1498,7 +1498,7 @@
   },
   "RMP_C05_signature_top100.txt": {
     "files": [
-      "data/processed/signatures/RMP_C05_signature_top100.txt"
+      "signatures/RMP_C05_signature_top100.txt"
     ],
     "sha256": "f2398944ccd60c6f1ead69fd23c3e98960b194eedc4bb493c654b32d959eeb2c",
     "rows": "",
@@ -1509,7 +1509,7 @@
   },
   "RMP_C05_signature_top50.txt": {
     "files": [
-      "data/processed/signatures/RMP_C05_signature_top50.txt"
+      "signatures/RMP_C05_signature_top50.txt"
     ],
     "sha256": "268316edfa7fd337e23d5ff4b5eda07bbd589129db3481d9120a4947125a7095",
     "rows": "",
@@ -1520,7 +1520,7 @@
   },
   "RMP_C06_signature_top100.txt": {
     "files": [
-      "data/processed/signatures/RMP_C06_signature_top100.txt"
+      "signatures/RMP_C06_signature_top100.txt"
     ],
     "sha256": "e5f281dfc6b0681d6f73aa14fb1896aa058adb5d6b9f6df2e69d516cceeec67d",
     "rows": "",
@@ -1531,7 +1531,7 @@
   },
   "RMP_C06_signature_top50.txt": {
     "files": [
-      "data/processed/signatures/RMP_C06_signature_top50.txt"
+      "signatures/RMP_C06_signature_top50.txt"
     ],
     "sha256": "a9b490e952e56a5ee72688d754fbb5834425df14d8508f3109750891d2f3a3e7",
     "rows": "",
@@ -1542,7 +1542,7 @@
   },
   "RMP_C07_signature_top100.txt": {
     "files": [
-      "data/processed/signatures/RMP_C07_signature_top100.txt"
+      "signatures/RMP_C07_signature_top100.txt"
     ],
     "sha256": "6ae0af3c3992edc42ba68d9c40fe8b873f90b8b8da5042717bdb052766cf9dc9",
     "rows": "",
@@ -1553,7 +1553,7 @@
   },
   "RMP_C07_signature_top50.txt": {
     "files": [
-      "data/processed/signatures/RMP_C07_signature_top50.txt"
+      "signatures/RMP_C07_signature_top50.txt"
     ],
     "sha256": "75d9f527f1619f35cb2eebcfdb0f329ac0d74b55eb7103f689a7102378e6a03a",
     "rows": "",
@@ -1564,7 +1564,7 @@
   },
   "anonymous_records.json": {
     "files": [
-      "data/metadata/evidence/anonymous_records.json"
+      "metadata/evidence/anonymous_records.json"
     ],
     "sha256": "99ebbf28cba07711e0c80d89db55f79a771e0eb40d5f0e50b4abbf0d21543e74",
     "rows": "",
@@ -1575,7 +1575,7 @@
   },
   "anonymous_QC_records.json": {
     "files": [
-      "data/metadata/evidence/anonymous_QC_records.json"
+      "metadata/evidence/anonymous_QC_records.json"
     ],
     "sha256": "ad061765ce05aaecb5119ed7c7b66a7b4fd0ab3a2a333d00e516b3c4a8834d08",
     "rows": "",
@@ -1586,7 +1586,7 @@
   },
   "IDENTITY_KEY.tsv": {
     "files": [
-      "data/metadata/evidence/IDENTITY_KEY.tsv"
+      "metadata/evidence/IDENTITY_KEY.tsv"
     ],
     "sha256": "f7b1f8f52f2a492ab979691c71affa45a8c6f991c0bbd8424a5e9f7290b3035d",
     "rows": 7,
@@ -1597,7 +1597,7 @@
   },
   "E1_RULES_CONFIG.json": {
     "files": [
-      "data/metadata/evidence/frozen_rule_parameters.json"
+      "metadata/evidence/frozen_rule_parameters.json"
     ],
     "sha256": "de662d6f82840b03e4d9d78c9bf5d1a6db56cbdc6ebca7f0902e64554e35b32e",
     "rows": "",
@@ -1608,7 +1608,7 @@
   },
   "S10_final_rules.json": {
     "files": [
-      "data/metadata/evidence/claim_rule_parameters.json"
+      "metadata/evidence/claim_rule_parameters.json"
     ],
     "sha256": "ef1379435ea4fd717a7bc54ee3fe4897252157c9d6fa3c68e2c341e8a84b69ee",
     "rows": "",
@@ -1619,7 +1619,7 @@
   },
   "current_parameters.json": {
     "files": [
-      "data/metadata/current_parameters.json"
+      "metadata/current_parameters.json"
     ],
     "sha256": "a3389ce21ff6d052e0a3d43340ea583a61237e49476e43b5edd413f2758fa52d",
     "rows": "",
@@ -1630,7 +1630,7 @@
   },
   "cross_cohort_matching.json": {
     "files": [
-      "data/metadata/config/cross_cohort_matching.json"
+      "metadata/config/cross_cohort_matching.json"
     ],
     "sha256": "5af21c3579722c32ff705a6566392b2bd0c137337dca95096ce907ab6ac15c21",
     "rows": "",
@@ -1641,7 +1641,7 @@
   },
   "external_reproducibility.json": {
     "files": [
-      "data/metadata/config/external_reproducibility.json"
+      "metadata/config/external_reproducibility.json"
     ],
     "sha256": "b80cce4526e075cc9b21abd950ddc2726224b49f5f97e89f89a6b507da13962e",
     "rows": "",
@@ -1652,7 +1652,7 @@
   },
   "frozen_rmp_construction.json": {
     "files": [
-      "data/metadata/config/frozen_rmp_construction.json"
+      "metadata/config/frozen_rmp_construction.json"
     ],
     "sha256": "aaf5293cc9eb8074a5e25a68319dbe6a15d6a4b3aefd7a28de25d679e4e01b67",
     "rows": "",
@@ -1663,7 +1663,7 @@
   },
   "pathological_states.json": {
     "files": [
-      "data/metadata/config/pathological_states.json"
+      "metadata/config/pathological_states.json"
     ],
     "sha256": "3b05cf7f0180b15fb5b414e699da339a5161efa90f4a027e79448628e6a16ea6",
     "rows": "",
@@ -1674,7 +1674,7 @@
   },
   "pdo_drug_response.json": {
     "files": [
-      "data/metadata/config/pdo_drug_response.json"
+      "metadata/config/pdo_drug_response.json"
     ],
     "sha256": "1cccfe5c5e3b497cac057044d7492534e26fe80b001971abaddc53440b6d46e4",
     "rows": "",
@@ -1685,7 +1685,7 @@
   },
   "controlled_Q_claims_by_world.tsv": {
     "files": [
-      "data/processed/evidence/controlled_Q_claims_by_world.tsv"
+      "controlled_Q_claims_by_world.tsv"
     ],
     "sha256": "335d56b02d7f75a387660b73765fb441aa7f80bd02d33d572135333ec8150f0e",
     "rows": 20160,
@@ -1696,7 +1696,7 @@
   },
   "controlled_sensitivity_depth_pairs.tsv": {
     "files": [
-      "data/processed/evidence/controlled_sensitivity_depth_pairs.tsv"
+      "controlled_sensitivity_depth_pairs.tsv"
     ],
     "sha256": "2e1e26743a7fda97258c2a86e661b3c92ef61bc16bb903e8cc5615818bbdb249",
     "rows": 1680,
@@ -1707,7 +1707,7 @@
   },
   "controlled_sensitivity_depth_predictiveness.tsv": {
     "files": [
-      "results/tables/evidence/controlled_sensitivity_depth_predictiveness.tsv"
+      "evidence/controlled_sensitivity_depth_predictiveness.tsv"
     ],
     "sha256": "27464f06b89aa5dab4708c374f54ce1b23e03f3b5c17ea0bea7d6b23513ae4c9",
     "rows": 3,
@@ -1718,7 +1718,7 @@
   },
   "real_Q_claims_by_spec.tsv": {
     "files": [
-      "results/tables/evidence/real_Q_claims_by_spec.tsv"
+      "evidence/real_Q_claims_by_spec.tsv"
     ],
     "sha256": "00c55be00dd1b303de9b31061ae55d1b015f3de5ee99842d2085e9c28e51f042",
     "rows": 252,
@@ -1729,7 +1729,7 @@
   },
   "real_patient_measurements.tsv": {
     "files": [
-      "data/processed/external_rna/patient_measurements.tsv"
+      "patient_measurements.tsv"
     ],
     "sha256": "1003b118fbe6654b7ea2a88b4b394b4b8124932f3ef1f433affec80442743008",
     "rows": 1512,
@@ -1740,7 +1740,7 @@
   },
   "seven_RMP_profiles.tsv": {
     "files": [
-      "results/tables/evidence/seven_RMP_profiles.tsv"
+      "evidence/seven_RMP_profiles.tsv"
     ],
     "sha256": "8afdcf08811d8b00cc80b4c9f5ceecb49f7c7c678d305e7c6798c38719709acb",
     "rows": 14,
@@ -1751,7 +1751,7 @@
   },
   "simulated_patient_tails.tsv": {
     "files": [
-      "data/processed/evidence/simulated_patient_tails.tsv"
+      "simulated_patient_tails.tsv"
     ],
     "sha256": "b6b38daeafb92865e8266e1c5888fc73ce63e1008279bfd2839c6897e4ce7403",
     "rows": 100800,
@@ -1762,7 +1762,7 @@
   },
   "controlled_patient_measures.tsv": {
     "files": [
-      "data/processed/evidence/controlled_patient_measures.tsv"
+      "controlled_patient_measures.tsv"
     ],
     "sha256": "e85f7fc18805229d446c0558ebbfde71fd52aae72342a4af1029a58c52143790",
     "rows": 168000,
@@ -1773,7 +1773,7 @@
   },
   "controlled_patient_measures_depth4x.tsv": {
     "files": [
-      "data/processed/evidence/controlled_patient_measures_depth4x.tsv"
+      "controlled_patient_measures_depth4x.tsv"
     ],
     "sha256": "b10ec6987ccf63713a76313b054da9746f113038d7798ded9a814849c0689554",
     "rows": 84000,
@@ -1784,7 +1784,7 @@
   },
   "controlled_truth.tsv": {
     "files": [
-      "data/processed/evidence/controlled_truth.tsv"
+      "controlled_truth.tsv"
     ],
     "sha256": "d7dc96eebf949e2a8f90b88ca903b4136255ede92366b1eb6fb1156b421814b2",
     "rows": 47040,
@@ -1795,7 +1795,7 @@
   },
   "controlled_truth_depth4x.tsv": {
     "files": [
-      "data/processed/evidence/controlled_truth_depth4x.tsv"
+      "controlled_truth_depth4x.tsv"
     ],
     "sha256": "cf607c2b7d567e344992681555f84b09e34d8f1d7d8f4ec196ecf25822334ab2",
     "rows": 23520,
@@ -1806,7 +1806,7 @@
   },
   "controlled_world_results.tsv": {
     "files": [
-      "data/processed/evidence/controlled_world_results.tsv"
+      "controlled_world_results.tsv"
     ],
     "sha256": "a44ea1828e4d4a4515663908e1ffcc091d3e23bb1ab1e395af4cad79243f60f4",
     "rows": 33600,
@@ -1817,7 +1817,7 @@
   },
   "controlled_world_results_depth4x.tsv": {
     "files": [
-      "data/processed/evidence/controlled_world_results_depth4x.tsv"
+      "controlled_world_results_depth4x.tsv"
     ],
     "sha256": "5f512adb7d2769ca8d7c4f39c0e15042510351cff5a06cb877ed627a3ebaff03",
     "rows": 16800,
@@ -1828,9 +1828,9 @@
   },
   "real_q_background_draws.tsv": {
     "files": [
-      "data/processed/external_rna/real_q_background_draws_part01.tsv",
-      "data/processed/external_rna/real_q_background_draws_part02.tsv",
-      "data/processed/external_rna/real_q_background_draws_part03.tsv"
+      "real_q_background_draws_part01.tsv",
+      "real_q_background_draws_part02.tsv",
+      "real_q_background_draws_part03.tsv"
     ],
     "sha256": "e06e1d0c073774b7c654e37f44b951699936e13f3d3a5692fab2301661ef0abd",
     "rows": 704592,
@@ -1841,7 +1841,7 @@
   },
   "grid_summary.tsv": {
     "files": [
-      "data/processed/evidence/grid_summary.tsv"
+      "grid_summary.tsv"
     ],
     "sha256": "27c842b8977a4fab1a7eca1282d92d363af89e61aa2b51446aa8bb89f10a0368",
     "rows": 56,
@@ -1852,7 +1852,7 @@
   },
   "parameter_paths.tsv": {
     "files": [
-      "data/processed/evidence/parameter_paths.tsv"
+      "parameter_paths.tsv"
     ],
     "sha256": "01939a2d053ee30764356fff9d55371818870b93d9892c124e23082d5a1f6466",
     "rows": 17280,
@@ -1863,7 +1863,7 @@
   },
   "table_B1_grid_reconciliation_exact.tsv": {
     "files": [
-      "results/tables/evidence/parameter_grid_retention.tsv"
+      "evidence/parameter_grid_retention.tsv"
     ],
     "sha256": "79ad04a20d37796a2d515a18c35203e39e871924bddc4d65c73544e54ea59488",
     "rows": 14,
@@ -1874,7 +1874,7 @@
   },
   "table_D_final_7RMP_claim_conditioned_profiles.tsv": {
     "files": [
-      "data/processed/proteomics/dci_reference.tsv"
+      "proteomics/dci_reference.tsv"
     ],
     "sha256": "ce8c32d91807ffaa9b30f81750b228e62f3f818355525422d0618c26123f4cb2",
     "rows": 14,
@@ -1885,7 +1885,7 @@
   },
   "parameter_grid_summary.tsv": {
     "files": [
-      "results/tables/evidence/parameter_grid_summary.tsv"
+      "evidence/parameter_grid_summary.tsv"
     ],
     "sha256": "0c6cd045bba29ea9a88b37cf5e63be2821d48a02bb6ac17bd1a91e61027dc605",
     "rows": 56,
@@ -1896,7 +1896,7 @@
   },
   "condition_summary.tsv": {
     "files": [
-      "data/processed/figures/condition_summary.tsv"
+      "figures/condition_summary.tsv"
     ],
     "sha256": "4f79870e52276fa399488aa611e8bc4c9a8e8f64264a419c690ef43c320a783f",
     "rows": 70,
@@ -1907,7 +1907,7 @@
   },
   "program_profiles.tsv": {
     "files": [
-      "data/processed/evidence/frozen_program_evidence.tsv"
+      "frozen_program_evidence.tsv"
     ],
     "sha256": "f95846ef3209cd9396d43bd18eba9fa4a49986c802ebae347782a91aa888259f",
     "rows": 14,
@@ -1918,7 +1918,7 @@
   },
   "strategy_counts.tsv": {
     "files": [
-      "data/processed/figures/strategy_counts.tsv"
+      "figures/strategy_counts.tsv"
     ],
     "sha256": "88fd8b55cef6828adaf76eac4fe74dbbfa0901be7e5073bc92abd1e67b33a96d",
     "rows": 8,
@@ -1929,7 +1929,7 @@
   },
   "Fig9_input_data.tsv": {
     "files": [
-      "data/processed/figures/Fig9_input_data.tsv"
+      "figures/Fig9_input_data.tsv"
     ],
     "sha256": "eeb175ab09cd3db9897463d4e4862243db46082251ad99536381958d6f76115a",
     "rows": 7,
@@ -1940,7 +1940,7 @@
   },
   "workflow.tsv": {
     "files": [
-      "data/processed/figures/workflow.tsv"
+      "figures/workflow.tsv"
     ],
     "sha256": "2bd8de9b332c6b4b2c7cdd25b96099172ac56842011b9afe52abbce185e64e0c",
     "rows": 18,
@@ -1951,7 +1951,7 @@
   },
   "grouping_program_metrics.tsv": {
     "files": [
-      "data/processed/figures/grouping_program_metrics.tsv"
+      "figures/grouping_program_metrics.tsv"
     ],
     "sha256": "a2e955e5bdc8d3beec4e9f02103047e337454c0bf625dafc095d37c63a06b94e",
     "rows": 112,
@@ -1962,7 +1962,7 @@
   },
   "grouping_registry.tsv": {
     "files": [
-      "data/processed/figures/grouping_registry.tsv"
+      "figures/grouping_registry.tsv"
     ],
     "sha256": "15c13c0902998fa35db9f3cc98f58b93ec79ab1f6425e4254c48d070c6438b20",
     "rows": 16,
@@ -1973,7 +1973,7 @@
   },
   "controlled_claim_operating_characteristics.tsv": {
     "files": [
-      "results/tables/evidence/controlled_claim_operating_characteristics.tsv"
+      "evidence/controlled_claim_operating_characteristics.tsv"
     ],
     "sha256": "68f36ed0c7faca03f287de970f60ef1a41184f00bc7f974b7311545ba2377dca",
     "rows": 6048,
@@ -1984,7 +1984,7 @@
   },
   "controlled_mean_null_family.tsv": {
     "files": [
-      "results/tables/evidence/controlled_mean_null_family.tsv"
+      "evidence/controlled_mean_null_family.tsv"
     ],
     "sha256": "e2cb464764d6a38de0be19638851f1f526d63204e2022ff48ccd6327d78f5b90",
     "rows": 36,
@@ -1995,7 +1995,7 @@
   },
   "partial_conjunction_resolution.tsv": {
     "files": [
-      "results/tables/evidence/partial_conjunction_resolution.tsv"
+      "evidence/partial_conjunction_resolution.tsv"
     ],
     "sha256": "b209c50fd66898dd1a253ff3c1e5c604ece2914e7a76cbabcd2678beea984d3e",
     "rows": 6,
@@ -2006,7 +2006,7 @@
   },
   "real_legacy_leave_one_summary.tsv": {
     "files": [
-      "results/tables/evidence/real_legacy_leave_one_summary.tsv"
+      "evidence/real_legacy_leave_one_summary.tsv"
     ],
     "sha256": "37f68c479999dc9994f90838b8067a85a9fd4c480a88bfe8c01b89a948de7608",
     "rows": 14,
@@ -2017,7 +2017,7 @@
   },
   "table_A3_P_coverage_subsampling_stability.tsv": {
     "files": [
-      "results/tables/evidence/table_A3_P_coverage_subsampling_stability.tsv"
+      "evidence/table_A3_P_coverage_subsampling_stability.tsv"
     ],
     "sha256": "a1287396e173e4fa44720018410774cbfab91ed8aa7b81e32370e1f56722c659",
     "rows": 83,
@@ -2028,7 +2028,7 @@
   },
   "A_GSE160269_fit_sample_lineage.tsv": {
     "files": [
-      "data/metadata/discovery/GSE160269_lineage.tsv"
+      "metadata/discovery/GSE160269_lineage.tsv"
     ],
     "sha256": "2164c3fc15690d68cac262d5b4d11f1dce4ad4af5b4bcc04590457adf4368769",
     "rows": 60,
@@ -2039,7 +2039,7 @@
   },
   "A_GSE188900_fit_sample_lineage.tsv": {
     "files": [
-      "data/metadata/discovery/GSE188900_lineage.tsv"
+      "metadata/discovery/GSE188900_lineage.tsv"
     ],
     "sha256": "99824dbb2666fd262cf886a2984bb919a0caeefc230b2bd1e8dd2611e9570782",
     "rows": 7,
@@ -2050,7 +2050,7 @@
   },
   "B_between_cohort_gene_scope.tsv": {
     "files": [
-      "results/tables/proteomics/cross_cohort_gene_concordance.tsv"
+      "proteomics/cross_cohort_gene_concordance.tsv"
     ],
     "sha256": "f798a6ae4f36601026fb81c0f28f7390cfbfbd240d636dabd6e4ef0fdf12fe33",
     "rows": 28,
@@ -2061,7 +2061,7 @@
   },
   "B_between_cohort_gene_values.tsv": {
     "files": [
-      "results/tables/proteomics/cross_cohort_gene_effects.tsv"
+      "proteomics/cross_cohort_gene_effects.tsv"
     ],
     "sha256": "7f6b5f3c8078764b3cb51d921e0063d9ac96be0112c45785e66e730bbbbbcb61",
     "rows": 230,
@@ -2072,7 +2072,7 @@
   },
   "C_all15_scores_and_endpoints.tsv": {
     "files": [
-      "data/processed/pdo/day15_membership_scores.tsv"
+      "pdo/day15_membership_scores.tsv"
     ],
     "sha256": "c505399c299ab86eced9ec2b67e2d6b53a4eed590aea7a346adee8db6a58ff7b",
     "rows": 15,
@@ -2083,7 +2083,7 @@
   },
   "C_day15_seven_program_diagnostic.tsv": {
     "files": [
-      "results/tables/pdo/PDO_day15_exact.tsv"
+      "pdo/PDO_day15_exact.tsv"
     ],
     "sha256": "6fbf127519833db1a03d7b3e815d03f37edc32faede9acd7e060bd8081fd0c49",
     "rows": 56,
@@ -2094,7 +2094,7 @@
   },
   "C_day15_source_wells.tsv": {
     "files": [
-      "data/processed/pdo/day15_source_wells.tsv"
+      "pdo/day15_source_wells.tsv"
     ],
     "sha256": "a41305057d0726ee1bd841f6fc9327bd97c57f45b71a4017bf4d457a7631aa9e",
     "rows": 144,
@@ -2105,7 +2105,7 @@
   },
   "GSE160269_fit_lineage.tsv": {
     "files": [
-      "data/metadata/discovery/GSE160269_lineage.tsv"
+      "metadata/discovery/GSE160269_lineage.tsv"
     ],
     "sha256": "2164c3fc15690d68cac262d5b4d11f1dce4ad4af5b4bcc04590457adf4368769",
     "rows": 60,
@@ -2116,7 +2116,7 @@
   },
   "GSE188900_fit_lineage.tsv": {
     "files": [
-      "data/metadata/discovery/GSE188900_lineage.tsv"
+      "metadata/discovery/GSE188900_lineage.tsv"
     ],
     "sha256": "99824dbb2666fd262cf886a2984bb919a0caeefc230b2bd1e8dd2611e9570782",
     "rows": 7,
@@ -2127,7 +2127,7 @@
   },
   "technical_conditions.tsv": {
     "files": [
-      "results/tables/evidence/TECHNICAL_CONDITION_SOURCE_DATA.tsv"
+      "evidence/TECHNICAL_CONDITION_SOURCE_DATA.tsv"
     ],
     "sha256": "90c275283ac6c116d471d630d6c961f2f3748ee4c50d940c5700e54450a0b5d6",
     "rows": 98,
@@ -2138,7 +2138,7 @@
   },
   "FigS9_c.tsv": {
     "files": [
-      "results/tables/evidence/controlled_sensitivity_depth_predictiveness.tsv"
+      "evidence/controlled_sensitivity_depth_predictiveness.tsv"
     ],
     "sha256": "27464f06b89aa5dab4708c374f54ce1b23e03f3b5c17ea0bea7d6b23513ae4c9",
     "rows": 3,
@@ -2149,7 +2149,7 @@
   },
   "cohort_cell_counts.tsv": {
     "files": [
-      "results/tables/quality/cnmf_input_cell_counts.tsv"
+      "quality/cnmf_input_cell_counts.tsv"
     ],
     "sha256": "dc0f80088e175e129d4e90ca3483f6d95b2fe472fc400a590b7108c3a23bb3da",
     "rows": 69,
@@ -2160,7 +2160,7 @@
   },
   "formal_cnmf.tsv": {
     "files": [
-      "results/tables/discovery/formal_cnmf.tsv"
+      "formal_cnmf.tsv"
     ],
     "sha256": "37bc6e19626ab2f30f67816808553b4667696ef1bd429e4b4c1f13d312adce41",
     "rows": 3,
@@ -2171,7 +2171,7 @@
   },
   "bounded_donor_sensitivity.tsv": {
     "files": [
-      "results/tables/quality/bounded_donor_sensitivity.tsv"
+      "quality/bounded_donor_sensitivity.tsv"
     ],
     "sha256": "ea89b323e280880b2b92f270c370e0a6d96538dc83fb878ce30195a95446974f",
     "rows": 7,
@@ -2182,7 +2182,7 @@
   },
   "candidate_rank_diagnostics.tsv": {
     "files": [
-      "results/tables/discovery/candidate_rank_diagnostics.tsv"
+      "candidate_rank_diagnostics.tsv"
     ],
     "sha256": "f41f16c4feb9775a920c277e7eee9dca7b216be7931ea25f4f81dc62d7c1c751",
     "rows": 18,
@@ -2193,18 +2193,18 @@
   },
   "gse188900_specimen_mapping.tsv": {
     "files": [
-      "data/metadata/quality/source_mapping.tsv"
+      "metadata/quality/source_mapping.tsv"
     ],
     "sha256": "c801887ebe8ad5359dbbeebf4bbec37b0a197e25c05f1bf2709380e406cac83f",
     "rows": 8,
     "columns": 15,
-    "role": "Original GEO/specimen-to-P1\u2013P6 records; unresolved donor fields are preserved",
+    "role": "Original GEO/specimen-to-P1–P6 records; unresolved donor fields are preserved",
     "supplement": "S1;S3",
     "unit": "source specimen"
   },
   "unit_level_contributions.tsv": {
     "files": [
-      "results/tables/discovery/unit_level_contributions.tsv"
+      "unit_level_contributions.tsv"
     ],
     "sha256": "8964ee55136208cc21f1bc43b030298ab59fed02bc46de00fa45e06b24de67cf",
     "rows": 663,
@@ -2215,7 +2215,7 @@
   },
   "weighting_summary.tsv": {
     "files": [
-      "results/tables/discovery/weighting_summary.tsv"
+      "weighting_summary.tsv"
     ],
     "sha256": "2537688f4061f6b6716fb0282b2f2337145075741b36a4f2ac43a36bef46bfe8",
     "rows": 7,
@@ -2226,7 +2226,7 @@
   },
   "rmp_frozen_signatures.tsv": {
     "files": [
-      "results/tables/discovery/frozen_signatures.tsv"
+      "frozen_signatures.tsv"
     ],
     "sha256": "8a9a281bd2ec55d9984bb1ee502fe2b52740f7248db68a4a6054736cf3ef32ab",
     "rows": 1050,
@@ -2237,7 +2237,7 @@
   },
   "final_claim_profiles.tsv": {
     "files": [
-      "results/tables/evidence/final_claim_profiles.tsv"
+      "evidence/final_claim_profiles.tsv"
     ],
     "sha256": "b3c51ca8605d4670798a5bd88d12f128f5231129a63c278632b0740a8ac5182a",
     "rows": 14,
@@ -2248,7 +2248,7 @@
   },
   "harmonized_grid.tsv": {
     "files": [
-      "results/tables/evidence/harmonized_grid.tsv"
+      "evidence/harmonized_grid.tsv"
     ],
     "sha256": "b91007aeb1213c97092e7d0289d5e28bcef8314d7abde1f96a5ea7091b605b58",
     "rows": 3024,
@@ -2259,7 +2259,7 @@
   },
   "retention_denominators.tsv": {
     "files": [
-      "results/tables/evidence/retention_denominators.tsv"
+      "evidence/retention_denominators.tsv"
     ],
     "sha256": "025d38edf8c33425374e190f9f53961fb4f2f10557e064d1f9c77132bbeb2016",
     "rows": 14,
@@ -2270,7 +2270,7 @@
   },
   "world_level_rates_recomputed.tsv": {
     "files": [
-      "results/tables/evidence/world_level_rates_recomputed.tsv"
+      "evidence/world_level_rates_recomputed.tsv"
     ],
     "sha256": "889ebcf06989bc3d8aeb79b835210e0a35db2a1e65d3ccabd0fbf57b2aa7e580",
     "rows": 48,
@@ -2281,7 +2281,7 @@
   },
   "cnmf_input_cell_counts.tsv": {
     "files": [
-      "results/tables/quality/cnmf_input_cell_counts.tsv"
+      "quality/cnmf_input_cell_counts.tsv"
     ],
     "sha256": "dc0f80088e175e129d4e90ca3483f6d95b2fe472fc400a590b7108c3a23bb3da",
     "rows": 69,
@@ -2292,7 +2292,7 @@
   },
   "CNV_configurations_by_patient.tsv": {
     "files": [
-      "results/tables/quality/CNV_configurations_by_patient.tsv"
+      "quality/CNV_configurations_by_patient.tsv"
     ],
     "sha256": "44cb59a2199ccb049eb8af2e8da6485e953c84ebb6132912933b4a264a05406b",
     "rows": 18,
@@ -2303,7 +2303,7 @@
   },
   "CNV_depth_associations.tsv": {
     "files": [
-      "results/tables/quality/CNV_depth_associations.tsv"
+      "quality/CNV_depth_associations.tsv"
     ],
     "sha256": "c8edbf496d34298150c5ce2576e366fe1dd19f209ec20e5eaaa5d027aeebffd3",
     "rows": 71,
@@ -2314,7 +2314,7 @@
   },
   "CNV_identity_decision.json": {
     "files": [
-      "data/metadata/quality/CNV_identity_decision.json"
+      "metadata/quality/CNV_identity_decision.json"
     ],
     "sha256": "06dfc3b8456eb2be28a3018970eed783fff9ab47506747b0cde00ba15fc3c9df",
     "rows": "",
@@ -2325,7 +2325,7 @@
   },
   "CNV_method_audit.tsv": {
     "files": [
-      "results/tables/quality/CNV_method_audit.tsv"
+      "quality/CNV_method_audit.tsv"
     ],
     "sha256": "c63f67ba1f887bb9aa16d815773e09e2bd1ecefb09bf8b9991ca64f7f83142e9",
     "rows": 13,
@@ -2336,18 +2336,18 @@
   },
   "donor_mapping.tsv": {
     "files": [
-      "data/metadata/quality/source_mapping.tsv"
+      "metadata/quality/source_mapping.tsv"
     ],
     "sha256": "c801887ebe8ad5359dbbeebf4bbec37b0a197e25c05f1bf2709380e406cac83f",
     "rows": 8,
     "columns": 15,
-    "role": "Original GEO/specimen-to-P1\u2013P6 records; unresolved donor fields are preserved",
+    "role": "Original GEO/specimen-to-P1–P6 records; unresolved donor fields are preserved",
     "supplement": "S1;S3",
     "unit": "source specimen"
   },
   "external_candidate_admission.tsv": {
     "files": [
-      "results/tables/quality/external_candidate_admission.tsv"
+      "quality/external_candidate_admission.tsv"
     ],
     "sha256": "89d02cc98df069c0d6650c2260cc592ee1a9c9c47e295c28274e285d03e73e55",
     "rows": 12,
@@ -2358,7 +2358,7 @@
   },
   "annotation_theme_support.tsv": {
     "files": [
-      "results/tables/discovery/annotation_theme_support.tsv"
+      "annotation_theme_support.tsv"
     ],
     "sha256": "45a551ab0d2e016355b67864e5980afc93ff7d105864d544baca6f5f1f40e82c",
     "rows": 294,
@@ -2369,7 +2369,7 @@
   },
   "enrichment_resources.tsv": {
     "files": [
-      "results/tables/discovery/enrichment_resources.tsv"
+      "enrichment_resources.tsv"
     ],
     "sha256": "7af6a139675600a6321520e35b306103de803872104d527a57999433de7d4c39",
     "rows": 4,
@@ -2380,7 +2380,7 @@
   },
   "frozen_signatures.tsv": {
     "files": [
-      "results/tables/discovery/frozen_signatures.tsv"
+      "frozen_signatures.tsv"
     ],
     "sha256": "8a9a281bd2ec55d9984bb1ee502fe2b52740f7248db68a4a6054736cf3ef32ab",
     "rows": 1050,
@@ -2391,8 +2391,8 @@
   },
   "ora_enrichment_all.tsv": {
     "files": [
-      "results/tables/discovery/ora_enrichment_all_part01.tsv",
-      "results/tables/discovery/ora_enrichment_all_part02.tsv"
+      "ora_enrichment_all_part01.tsv",
+      "ora_enrichment_all_part02.tsv"
     ],
     "sha256": "58ec1746ceab6903b1ebbd90c0a3f1aba875dc240e3c6bd8d086afe89354982d",
     "rows": 220626,
@@ -2403,7 +2403,7 @@
   },
   "preranked_enrichment_all.tsv": {
     "files": [
-      "results/tables/discovery/preranked_enrichment_all.tsv"
+      "preranked_enrichment_all.tsv"
     ],
     "sha256": "a6a1b0b17d90c745dfaa851f01efbb358a770759e02f43bceb5758a5ed774b32",
     "rows": 32760,
@@ -2414,7 +2414,7 @@
   },
   "program_annotation.tsv": {
     "files": [
-      "results/tables/discovery/program_annotation.tsv"
+      "program_annotation.tsv"
     ],
     "sha256": "fa85fea0aa58e69fb0068c18b7bb8e1549a16a2eac4a7c0497337abcbad5523f",
     "rows": 7,
@@ -2425,7 +2425,7 @@
   },
   "shared_measured_gene_background.tsv": {
     "files": [
-      "results/tables/discovery/shared_measured_gene_background.tsv"
+      "shared_measured_gene_background.tsv"
     ],
     "sha256": "f81ca5dbdfa52b6d5550cca99307cf8807ec5bcd14d53c5a831a1d1d0b0a0105",
     "rows": 9,
@@ -2436,7 +2436,7 @@
   },
   "all_80_pairs.tsv": {
     "files": [
-      "results/tables/discovery/all_80_pairs.tsv"
+      "all_80_pairs.tsv"
     ],
     "sha256": "6fbd8531a907373e3ee625cfb313da63b14cc327f3c11041fb47e4dd99953825",
     "rows": 80,
@@ -2447,7 +2447,7 @@
   },
   "gene_overlap.tsv": {
     "files": [
-      "results/tables/discovery/gene_overlap.tsv"
+      "gene_overlap.tsv"
     ],
     "sha256": "6014a8f0659e669ced5405d13a0fa29e7fe30d50b3c8e44f77aad2a7be1e42a8",
     "rows": 98,
@@ -2458,7 +2458,7 @@
   },
   "GSE160269_discovery_lineage.tsv": {
     "files": [
-      "data/metadata/discovery/GSE160269_lineage.tsv"
+      "metadata/discovery/GSE160269_lineage.tsv"
     ],
     "sha256": "2164c3fc15690d68cac262d5b4d11f1dce4ad4af5b4bcc04590457adf4368769",
     "rows": 60,
@@ -2469,7 +2469,7 @@
   },
   "GSE188900_discovery_lineage.tsv": {
     "files": [
-      "data/metadata/discovery/GSE188900_lineage.tsv"
+      "metadata/discovery/GSE188900_lineage.tsv"
     ],
     "sha256": "99824dbb2666fd262cf886a2984bb919a0caeefc230b2bd1e8dd2611e9570782",
     "rows": 7,
@@ -2480,7 +2480,7 @@
   },
   "LOPO.tsv": {
     "files": [
-      "results/tables/discovery/LOPO.tsv"
+      "LOPO.tsv"
     ],
     "sha256": "113ee85dd3564761086fbf30acce6f08b06b1bf03e022776d76ba9e4233d15c2",
     "rows": 663,
@@ -2491,7 +2491,7 @@
   },
   "matching_margins.tsv": {
     "files": [
-      "results/tables/discovery/matching_margins.tsv"
+      "matching_margins.tsv"
     ],
     "sha256": "13766d5e26158fa7579a57bf3ea602d5e32b905a2c11c1ed3b8055a590371d1c",
     "rows": 7,
@@ -2502,7 +2502,7 @@
   },
   "patient_score_correlations.tsv": {
     "files": [
-      "results/tables/external_rna/program_score_correlations.tsv"
+      "external_rna/program_score_correlations.tsv"
     ],
     "sha256": "e5958a3357b1576d07a8755e164f7f9823c5958f55bb46b649530fe8ab673f81",
     "rows": 196,
@@ -2513,7 +2513,7 @@
   },
   "GSE203067_author_subset_Q_summary.tsv": {
     "files": [
-      "results/tables/external_rna/GSE203067_author_subset_Q_summary.tsv"
+      "external_rna/GSE203067_author_subset_Q_summary.tsv"
     ],
     "sha256": "0aea2ec6f9368a3b343396f90653fe1d5f7d2bfc34a91e1dfd8443b8f31fbd3f",
     "rows": 14,
@@ -2524,7 +2524,7 @@
   },
   "GSE203067_author_subset_retention.tsv": {
     "files": [
-      "results/tables/external_rna/GSE203067_author_subset_retention.tsv"
+      "external_rna/GSE203067_author_subset_retention.tsv"
     ],
     "sha256": "9a4eace083ce0e5b483379c3ae146887e7d9add8ef7053abe413f6a81db39f4a",
     "rows": 4,
@@ -2535,7 +2535,7 @@
   },
   "original_expression_summary.tsv": {
     "files": [
-      "results/tables/external_rna/original_expression_summary.tsv"
+      "external_rna/original_expression_summary.tsv"
     ],
     "sha256": "24eb6a04ffcf4b7ba30106d1bd07575071a5b226022eef00844ad48d85968e1d",
     "rows": 28,
@@ -2546,7 +2546,7 @@
   },
   "patient_expression.tsv": {
     "files": [
-      "results/tables/external_rna/patient_expression.tsv"
+      "external_rna/patient_expression.tsv"
     ],
     "sha256": "8ba6523d83cf86c905d04ea569dee644a6b341b9b71768cee222494e4f837650",
     "rows": 252,
@@ -2557,7 +2557,7 @@
   },
   "patient_Q.tsv": {
     "files": [
-      "results/tables/external_rna/patient_Q.tsv"
+      "external_rna/patient_Q.tsv"
     ],
     "sha256": "8a485eb80bc3ee70d1eeca6af8b111e3ed3eb67e5952b4830e2136e043fe1398",
     "rows": 252,
@@ -2568,7 +2568,7 @@
   },
   "patient_score_size_agreement.tsv": {
     "files": [
-      "results/tables/external_rna/patient_score_size_agreement.tsv"
+      "external_rna/patient_score_size_agreement.tsv"
     ],
     "sha256": "4cd23a21b8cddd075420a1c67a99312429f3eaa7e20796607df2367f6610111e",
     "rows": 14,
@@ -2579,7 +2579,7 @@
   },
   "Q_summary.tsv": {
     "files": [
-      "results/tables/external_rna/Q_summary.tsv"
+      "external_rna/Q_summary.tsv"
     ],
     "sha256": "baefeaec9b6f92b1acfed471e29bc9698d190b87dc693872e6ab2b120ef637a9",
     "rows": 28,
@@ -2590,7 +2590,7 @@
   },
   "QC.tsv": {
     "files": [
-      "results/tables/external_rna/QC.tsv"
+      "external_rna/QC.tsv"
     ],
     "sha256": "69e5847fbeb856753d9586edc9386da505402011dd74c24f6a7a58bd31784b29",
     "rows": 31,
@@ -2601,7 +2601,7 @@
   },
   "QC_cohort_conditions.tsv": {
     "files": [
-      "results/tables/external_rna/QC_cohort_conditions.tsv"
+      "external_rna/QC_cohort_conditions.tsv"
     ],
     "sha256": "d9fa99da3340750863fed2438dbf5b96c8bbe60d1737d98693fad4b28346f0b6",
     "rows": 70,
@@ -2612,7 +2612,7 @@
   },
   "ALL14_FROZEN_EVIDENCE_INPUT.tsv": {
     "files": [
-      "data/processed/evidence/frozen_program_evidence.tsv"
+      "frozen_program_evidence.tsv"
     ],
     "sha256": "f95846ef3209cd9396d43bd18eba9fa4a49986c802ebae347782a91aa888259f",
     "rows": 14,
@@ -2623,18 +2623,18 @@
   },
   "ALL7_STRATEGY_COMPARISON.tsv": {
     "files": [
-      "results/tables/evidence/ALL7_STRATEGY_COMPARISON.tsv"
+      "evidence/ALL7_STRATEGY_COMPARISON.tsv"
     ],
     "sha256": "be8311c42b8aeefcb5ef2d68f9ec314dede9a83957f87b96d8e654e20c2fc40e",
     "rows": 448,
     "columns": 9,
-    "role": "Complete 56-cell claim ledger for each signature size and M1\u2013M4 strategy",
+    "role": "Complete 56-cell claim ledger for each signature size and M1–M4 strategy",
     "supplement": "S5",
     "unit": "evidence"
   },
   "AUDIT_BRIDGE_RULES.json": {
     "files": [
-      "data/metadata/evidence/AUDIT_BRIDGE_RULES.json"
+      "metadata/evidence/AUDIT_BRIDGE_RULES.json"
     ],
     "sha256": "a414743d675dd734257263c57844b42e00a02e37828874e47ad442d0c2a742e3",
     "rows": "",
@@ -2645,7 +2645,7 @@
   },
   "COORDINATION_SUBCLAIM_RESULTS.tsv": {
     "files": [
-      "results/tables/evidence/COORDINATION_SUBCLAIM_RESULTS.tsv"
+      "evidence/COORDINATION_SUBCLAIM_RESULTS.tsv"
     ],
     "sha256": "0553323321b68cbf9c72861f5f6fe518a2b8d91519e2a2152843c5229102955a",
     "rows": 140,
@@ -2656,7 +2656,7 @@
   },
   "EDSC_threshold_sensitivity.tsv": {
     "files": [
-      "results/tables/evidence/EDSC_threshold_sensitivity.tsv"
+      "evidence/EDSC_threshold_sensitivity.tsv"
     ],
     "sha256": "14c6d0589e9caefe716d63c47f482fd0f22a5d37589cd2653b9043e52a7e65e8",
     "rows": 420,
@@ -2667,7 +2667,7 @@
   },
   "EMPIRICAL_VS_GENERIC_BOUNDARIES.tsv": {
     "files": [
-      "results/tables/evidence/EMPIRICAL_VS_GENERIC_BOUNDARIES.tsv"
+      "evidence/EMPIRICAL_VS_GENERIC_BOUNDARIES.tsv"
     ],
     "sha256": "f6ae4977dd827a767195a1e7d32adf09588bd5cc726f12398c5c443362709cd7",
     "rows": 672,
@@ -2678,7 +2678,7 @@
   },
   "framework_ablation.tsv": {
     "files": [
-      "results/tables/evidence/framework_ablation.tsv"
+      "evidence/framework_ablation.tsv"
     ],
     "sha256": "89f9a37ea75046647164153feca98d011fe01209c6b1d41f266aa8334a1988c2",
     "rows": 12,
@@ -2689,7 +2689,7 @@
   },
   "framework_leave_one_domain_out.tsv": {
     "files": [
-      "results/tables/evidence/framework_leave_one_domain_out.tsv"
+      "evidence/framework_leave_one_domain_out.tsv"
     ],
     "sha256": "02abb928aecc146b7109f7b81f69f87a1ce305358300a4b0d107418175af2c35",
     "rows": 672,
@@ -2700,7 +2700,7 @@
   },
   "profiles.tsv": {
     "files": [
-      "data/processed/evidence/frozen_program_evidence.tsv"
+      "frozen_program_evidence.tsv"
     ],
     "sha256": "f95846ef3209cd9396d43bd18eba9fa4a49986c802ebae347782a91aa888259f",
     "rows": 14,
@@ -2711,18 +2711,18 @@
   },
   "PROGRAM_STRATEGY_COUNTS.tsv": {
     "files": [
-      "results/tables/evidence/PROGRAM_STRATEGY_COUNTS.tsv"
+      "evidence/PROGRAM_STRATEGY_COUNTS.tsv"
     ],
     "sha256": "f60b248b2123636778a429a374d8c8e8f373a3eb128958de4cad17c13ddf19d3",
     "rows": 56,
     "columns": 8,
-    "role": "M1\u2013M4 claim-state counts at each signature size",
+    "role": "M1–M4 claim-state counts at each signature size",
     "supplement": "S5",
     "unit": "evidence"
   },
   "recomputed_audit_bridge.tsv": {
     "files": [
-      "results/tables/evidence/recomputed_audit_bridge.tsv"
+      "evidence/recomputed_audit_bridge.tsv"
     ],
     "sha256": "8c13658be122bf97626edab3b6f50ed12b7fe0db3674b8787a14ba3ac10214ba",
     "rows": 14,
@@ -2733,7 +2733,7 @@
   },
   "STAGE3_FULL_ENDPOINTS_REUSED.tsv": {
     "files": [
-      "data/processed/evidence/technical_perturbation_endpoints.tsv"
+      "technical_perturbation_endpoints.tsv"
     ],
     "sha256": "757fd6b1b4be196753c1699e852d5fa824d7e053ddd9f26b9bb3e031ad4f14ab",
     "rows": 1008,
@@ -2744,7 +2744,7 @@
   },
   "TECHNICAL_CONDITION_SOURCE_DATA.tsv": {
     "files": [
-      "results/tables/evidence/TECHNICAL_CONDITION_SOURCE_DATA.tsv"
+      "evidence/TECHNICAL_CONDITION_SOURCE_DATA.tsv"
     ],
     "sha256": "90c275283ac6c116d471d630d6c961f2f3748ee4c50d940c5700e54450a0b5d6",
     "rows": 98,
@@ -2755,7 +2755,7 @@
   },
   "bulk_context.tsv": {
     "files": [
-      "results/tables/tissue_rna/bulk_context.tsv"
+      "tissue_rna/bulk_context.tsv"
     ],
     "sha256": "7b67ab92a15ff24669c030aa473561699a83236426ad7ddd0afe9be7ebe6bce4",
     "rows": 20,
@@ -2766,7 +2766,7 @@
   },
   "bulk_context_gene_overlap.tsv": {
     "files": [
-      "results/tables/tissue_rna/bulk_context_gene_overlap.tsv"
+      "tissue_rna/bulk_context_gene_overlap.tsv"
     ],
     "sha256": "7e2b9391219f7e67258e0e8c7aea5fb947ba716fdeacf35225c82adc8a2d070c",
     "rows": 6,
@@ -2777,18 +2777,18 @@
   },
   "bulk_paired_effects.tsv": {
     "files": [
-      "results/tables/tissue_rna/bulk_paired_effects.tsv"
+      "tissue_rna/bulk_paired_effects.tsv"
     ],
     "sha256": "3fcd55058fe274b777cf4d44ca82b9bbdb2fc669ab8667bdadaa8d37c8522259",
     "rows": 7,
     "columns": 10,
-    "role": "Seven-program paired bulk tumor\u2013adjacent differences with separate BH7",
+    "role": "Seven-program paired bulk tumor–adjacent differences with separate BH7",
     "supplement": "S6",
     "unit": "tissue_rna"
   },
   "bulk_patient_scores.tsv": {
     "files": [
-      "data/processed/tissue_rna/bulk_patient_scores.tsv"
+      "tissue_rna/bulk_patient_scores.tsv"
     ],
     "sha256": "642cb2e98b090acaecce01ecf50b1efcd35d2c480970801c56eb20a2c459b046",
     "rows": 179,
@@ -2799,7 +2799,7 @@
   },
   "bulk_subseries_counts.tsv": {
     "files": [
-      "results/tables/tissue_rna/bulk_subseries_counts.tsv"
+      "tissue_rna/bulk_subseries_counts.tsv"
     ],
     "sha256": "429026bb71f954cbe218b10add9d0398657ba7e50aefc4c7ff78890ad98ff58f",
     "rows": 2,
@@ -2810,7 +2810,7 @@
   },
   "clinical_endpoints.tsv": {
     "files": [
-      "results/tables/tissue_rna/clinical_endpoints.tsv"
+      "tissue_rna/clinical_endpoints.tsv"
     ],
     "sha256": "e649c9cfd2912205107d23f5ed4e29805b4d4417a72da710b10c713eacfeb0aa",
     "rows": 28,
@@ -2821,7 +2821,7 @@
   },
   "complete_pathology_family_sensitivity.tsv": {
     "files": [
-      "results/tables/tissue_rna/complete_pathology_family_sensitivity.tsv"
+      "tissue_rna/complete_pathology_family_sensitivity.tsv"
     ],
     "sha256": "3a845c8213980997bf4d635e3bbc63bbb92935906ae052a077a6e444228c3d51",
     "rows": 14,
@@ -2832,7 +2832,7 @@
   },
   "context_gene_sets.tsv": {
     "files": [
-      "data/metadata/tissue_rna/context_gene_sets.tsv"
+      "metadata/tissue_rna/context_gene_sets.tsv"
     ],
     "sha256": "3e64e957ff03086e8e39b1a1d4bd93618ddb2afb3484d973f4a5c0c3654bfcb8",
     "rows": 63,
@@ -2843,7 +2843,7 @@
   },
   "fitted_state_model_diagnostics.tsv": {
     "files": [
-      "results/tables/tissue_rna/fitted_state_model_diagnostics.tsv"
+      "tissue_rna/fitted_state_model_diagnostics.tsv"
     ],
     "sha256": "a68baf0f387418b76051035499d11fde3b487a8b70802a4114aa860bfc0b46e1",
     "rows": 14,
@@ -2854,7 +2854,7 @@
   },
   "LOPO_state_slopes.tsv": {
     "files": [
-      "results/tables/tissue_rna/LOPO_state_slopes.tsv"
+      "tissue_rna/LOPO_state_slopes.tsv"
     ],
     "sha256": "e2197093c135e111380d6389b0742206114707dd0a9535183b3a1235ea259537",
     "rows": 196,
@@ -2865,7 +2865,7 @@
   },
   "ordered_state_models.tsv": {
     "files": [
-      "results/tables/tissue_rna/ordered_state_models.tsv"
+      "tissue_rna/ordered_state_models.tsv"
     ],
     "sha256": "dc7c76e74fb171b8787773b09af5f7ee00b1cfd23336751b01ff94cfa6f37d0f",
     "rows": 14,
@@ -2876,7 +2876,7 @@
   },
   "OS_Cox_models.tsv": {
     "files": [
-      "results/tables/tissue_rna/OS_Cox_models.tsv"
+      "tissue_rna/OS_Cox_models.tsv"
     ],
     "sha256": "acfebc01e975d44e22ab1aa03d1341450f14704adf00a40525bc16b415b599f0",
     "rows": 14,
@@ -2887,7 +2887,7 @@
   },
   "paired_state_contrasts.tsv": {
     "files": [
-      "results/tables/tissue_rna/paired_state_contrasts.tsv"
+      "tissue_rna/paired_state_contrasts.tsv"
     ],
     "sha256": "4e965bf6ffc663f19c0cd62a509c7f48fb122e794601cd081983cd7dbf508434",
     "rows": 42,
@@ -2898,7 +2898,7 @@
   },
   "patient_state_scores.tsv": {
     "files": [
-      "data/processed/tissue_rna/patient_state_scores.tsv"
+      "tissue_rna/patient_state_scores.tsv"
     ],
     "sha256": "3d7320852c6cfb8e80da48ecbdba27bbd36ca7002dab0772c9eebc99780a1d86",
     "rows": 476,
@@ -2909,7 +2909,7 @@
   },
   "state_counts.tsv": {
     "files": [
-      "results/tables/tissue_rna/state_counts.tsv"
+      "tissue_rna/state_counts.tsv"
     ],
     "sha256": "6d67e2a37105d4bd610d46061fb040d6c0acc5171ed0bb21399102f0e576692d",
     "rows": 3,
@@ -2920,7 +2920,7 @@
   },
   "cross_cohort_gene_concordance.tsv": {
     "files": [
-      "results/tables/proteomics/cross_cohort_gene_concordance.tsv"
+      "proteomics/cross_cohort_gene_concordance.tsv"
     ],
     "sha256": "f798a6ae4f36601026fb81c0f28f7390cfbfbd240d636dabd6e4ef0fdf12fe33",
     "rows": 28,
@@ -2931,7 +2931,7 @@
   },
   "cross_cohort_gene_effects.tsv": {
     "files": [
-      "results/tables/proteomics/cross_cohort_gene_effects.tsv"
+      "proteomics/cross_cohort_gene_effects.tsv"
     ],
     "sha256": "7f6b5f3c8078764b3cb51d921e0063d9ac96be0112c45785e66e730bbbbbcb61",
     "rows": 230,
@@ -2942,7 +2942,7 @@
   },
   "Liu_gene_effects.tsv": {
     "files": [
-      "results/tables/proteomics/Liu_gene_effects.tsv"
+      "proteomics/Liu_gene_effects.tsv"
     ],
     "sha256": "9f196ff3c5ad265b95c3f6d8d21aeac9c0f807b6787d6cf790f58eb2c20b0fbe",
     "rows": 1050,
@@ -2953,7 +2953,7 @@
   },
   "Liu_mixed_directions.tsv": {
     "files": [
-      "results/tables/proteomics/Liu_mixed_directions.tsv"
+      "proteomics/Liu_mixed_directions.tsv"
     ],
     "sha256": "0bfb4330a1d8b84091a2fb5cc7737767e226df80a0b2462858a74d993aa4ae82",
     "rows": 28,
@@ -2964,7 +2964,7 @@
   },
   "paired_proteomic_scores.tsv": {
     "files": [
-      "data/processed/proteomics/paired_proteomic_scores.tsv"
+      "proteomics/paired_proteomic_scores.tsv"
     ],
     "sha256": "64e6273725c98b9a44571d6e4645ba3be338e9f09b6232a1581f6d1c7b2a3b2a",
     "rows": 1736,
@@ -2975,7 +2975,7 @@
   },
   "proteomic_contrasts.tsv": {
     "files": [
-      "results/tables/proteomics/proteomic_contrasts.tsv"
+      "proteomics/proteomic_contrasts.tsv"
     ],
     "sha256": "5fbe160173e4557d025b2173eb795f4c7714ce53f322c38addb61db00de3f3e3",
     "rows": 21,
@@ -2986,7 +2986,7 @@
   },
   "Zhao_gene_results.tsv": {
     "files": [
-      "results/tables/proteomics/Zhao_gene_results.tsv"
+      "proteomics/Zhao_gene_results.tsv"
     ],
     "sha256": "bd8a73fcbb3179011dd28d44abd73f163e9817a7df85e6f76e369757164db843",
     "rows": 1050,
@@ -2997,18 +2997,18 @@
   },
   "Zhao_program_coverage.tsv": {
     "files": [
-      "results/tables/proteomics/Zhao_program_coverage.tsv"
+      "proteomics/Zhao_program_coverage.tsv"
     ],
     "sha256": "a96eff75fac4a5fe5427e0d8670bb9e06fbad9b79e51679a219aaed0c81cd19f",
     "rows": 14,
     "columns": 27,
-    "role": "Second-cohort coverage and actual RNA\u2013protein concordance results for both sizes",
+    "role": "Second-cohort coverage and actual RNA–protein concordance results for both sizes",
     "supplement": "S7",
     "unit": "proteomics"
   },
   "PDO_day15_exact.tsv": {
     "files": [
-      "results/tables/pdo/PDO_day15_exact.tsv"
+      "pdo/PDO_day15_exact.tsv"
     ],
     "sha256": "6fbf127519833db1a03d7b3e815d03f37edc32faede9acd7e060bd8081fd0c49",
     "rows": 56,
@@ -3019,7 +3019,7 @@
   },
   "PDO_day15_membership_scores.tsv": {
     "files": [
-      "data/processed/pdo/day15_membership_scores.tsv"
+      "pdo/day15_membership_scores.tsv"
     ],
     "sha256": "c505399c299ab86eced9ec2b67e2d6b53a4eed590aea7a346adee8db6a58ff7b",
     "rows": 15,
@@ -3030,7 +3030,7 @@
   },
   "PDO_day15_source_wells.tsv": {
     "files": [
-      "data/processed/pdo/day15_source_wells.tsv"
+      "pdo/day15_source_wells.tsv"
     ],
     "sha256": "a41305057d0726ee1bd841f6fc9327bd97c57f45b71a4017bf4d457a7631aa9e",
     "rows": 144,
@@ -3041,7 +3041,7 @@
   },
   "PDO_exact_results.tsv": {
     "files": [
-      "results/tables/pdo/PDO_exact_results.tsv"
+      "pdo/PDO_exact_results.tsv"
     ],
     "sha256": "3aef7a86a5a68f942149daac1b9c77ff9c7b651eabbd3da0e91763a458f23e86",
     "rows": 120,
@@ -3052,7 +3052,7 @@
   },
   "PDO_IFN_incremental.tsv": {
     "files": [
-      "results/tables/pdo/PDO_IFN_incremental.tsv"
+      "pdo/PDO_IFN_incremental.tsv"
     ],
     "sha256": "1f8945521062b56fcf58e75a8cb7830c057d919f5e8997b2ddfbc8ed0234f7af",
     "rows": 12,
@@ -3063,7 +3063,7 @@
   },
   "PDO_patient_and_batch.tsv": {
     "files": [
-      "data/metadata/pdo/patient_and_batch.tsv"
+      "metadata/pdo/patient_and_batch.tsv"
     ],
     "sha256": "3bda74e4ed50c31c9f5a6bd266b31a0d51c8747acb4e71c5cbc4299bda3ed186",
     "rows": 10,
@@ -3074,7 +3074,7 @@
   },
   "PDO_public_dose_wells.tsv": {
     "files": [
-      "data/processed/pdo/dose_wells.tsv"
+      "pdo/dose_wells.tsv"
     ],
     "sha256": "80897e71a4b3b73922812159ba2303c3ed89fe95f9688e625d03dd7e9fb5e8c0",
     "rows": 240,
@@ -3085,7 +3085,7 @@
   },
   "PDO_robustness_L2O.tsv": {
     "files": [
-      "results/tables/pdo/PDO_robustness_L2O.tsv"
+      "pdo/PDO_robustness_L2O.tsv"
     ],
     "sha256": "1d5aacfbb14ed0ff79409e42ebd4f57416e0b6616ba398de35f477ce750b5a9f",
     "rows": 180,
@@ -3096,7 +3096,7 @@
   },
   "PDO_robustness_LOO.tsv": {
     "files": [
-      "results/tables/pdo/PDO_robustness_LOO.tsv"
+      "pdo/PDO_robustness_LOO.tsv"
     ],
     "sha256": "6b5470a5ffdccc22f6137d8d1191152b4c5df7f345b0332d07797416a0795ed1",
     "rows": 200,
@@ -3107,7 +3107,7 @@
   },
   "PDO_robustness_WT_LOO.tsv": {
     "files": [
-      "results/tables/pdo/PDO_robustness_WT_LOO.tsv"
+      "pdo/PDO_robustness_WT_LOO.tsv"
     ],
     "sha256": "8cdc196ac1b67cda510c9e68a7b07d10f6537b7f38b2f5332bd847baa2094096",
     "rows": 160,
@@ -3118,7 +3118,7 @@
   },
   "PDO_scores_endpoints.tsv": {
     "files": [
-      "data/processed/pdo/scores_endpoints.tsv"
+      "pdo/scores_endpoints.tsv"
     ],
     "sha256": "3a30b6494b81ce7d511ef2955c1c993b72786c39f126344644d85f51acd73e03",
     "rows": 10,
@@ -3129,7 +3129,7 @@
   },
   "PDO_standard_control_gene_membership.tsv": {
     "files": [
-      "data/metadata/pdo/control_gene_membership.tsv"
+      "metadata/pdo/control_gene_membership.tsv"
     ],
     "sha256": "844b9cf5de619db444353670cdf6ffe7e5d3eb9a85ab2afcb027f9d9c07a8288",
     "rows": 571,
@@ -3140,7 +3140,7 @@
   },
   "overlap_gene_background.tsv": {
     "files": [
-      "data/metadata/reference_programs/measured_background.tsv"
+      "metadata/reference_programs/measured_background.tsv"
     ],
     "sha256": "d7de7aba09791d48c365e6aca8854679ae891da6509cb98274435c68b1bd6d1c",
     "rows": 16131,
@@ -3151,7 +3151,7 @@
   },
   "published_program_overlap.tsv": {
     "files": [
-      "results/tables/reference_programs/published_program_overlap.tsv"
+      "reference_programs/published_program_overlap.tsv"
     ],
     "sha256": "aed154e2d2cfe13167f23ddc7222d15d2b44e1e4ceb662b8c1a774344b878987",
     "rows": 686,
@@ -3162,7 +3162,7 @@
   },
   "final_rules.json": {
     "files": [
-      "data/metadata/evidence/claim_rule_parameters.json"
+      "metadata/evidence/claim_rule_parameters.json"
     ],
     "sha256": "ef1379435ea4fd717a7bc54ee3fe4897252157c9d6fa3c68e2c341e8a84b69ee",
     "rows": "",
@@ -3173,7 +3173,7 @@
   },
   "figure_numeric_hashes.json": {
     "files": [
-      "data/metadata/figure_numeric_hashes.json"
+      "metadata/figure_numeric_hashes.json"
     ],
     "sha256": "a0734a5953cc4810647ac2236c0e4746aaeb839e3572e94fdd84f6243e056399",
     "rows": "",
@@ -3184,7 +3184,7 @@
   },
   "PREDEFINED_CNV_CONFIG.json": {
     "files": [
-      "data/metadata/quality/PREDEFINED_CNV_CONFIG.json"
+      "metadata/quality/PREDEFINED_CNV_CONFIG.json"
     ],
     "sha256": "8865a070ac61d87392c74000ab38e26b9951e7c8e8def5cefbea76429488c1a2",
     "rows": "",
@@ -3195,7 +3195,7 @@
   },
   "PREDEFINED_SCENARIOS.json": {
     "files": [
-      "data/metadata/quality/PREDEFINED_SCENARIOS.json"
+      "metadata/quality/PREDEFINED_SCENARIOS.json"
     ],
     "sha256": "c2731af860081a22217289cb56f211c4b0035aed4db4ba0631c935e82339902e",
     "rows": "",
@@ -3206,7 +3206,7 @@
   },
   "reference_resources.tsv": {
     "files": [
-      "data/metadata/reference_programs/resources.tsv"
+      "metadata/reference_programs/resources.tsv"
     ],
     "sha256": "71e1a7db40dd4a85a346c0084a0b45a0b6938beec0129aa5fee48bf61afd255d",
     "rows": 4,
@@ -3217,7 +3217,7 @@
   },
   "parameter_grid_integrity.json": {
     "files": [
-      "data/metadata/evidence/parameter_grid_integrity.json"
+      "metadata/evidence/parameter_grid_integrity.json"
     ],
     "sha256": "f7cd26bc66d3e996403c2dc490755fc533bbf188e13fb6fc6e2670b3162f3101",
     "rows": "",
@@ -3228,7 +3228,7 @@
   },
   "S5_EVIDENCE_INCREMENTAL_VALUE.tsv": {
     "files": [
-      "results/tables/evidence/cross_claim_qualification_summary.tsv"
+      "evidence/cross_claim_qualification_summary.tsv"
     ],
     "sha256": "c27785b7f6a851a4997073ea18b5b119b362617813352ef3d31c81477c5a38a6",
     "rows": 12,
@@ -3239,7 +3239,7 @@
   },
   "domain_masking_summary.tsv": {
     "files": [
-      "results/tables/evidence/cross_claim_qualification_summary.tsv"
+      "evidence/cross_claim_qualification_summary.tsv"
     ],
     "sha256": "c27785b7f6a851a4997073ea18b5b119b362617813352ef3d31c81477c5a38a6",
     "rows": 12,

@@ -7,7 +7,7 @@ from _paths import data_path,read_table,dataset_bytes,OUTPUT_ROOT
 
 import ast,pandas as pd
 index=pd.read_csv(ROOT/'docs/figures.tsv',sep='\t')
-assert set(index.Figure_ID)=={f'Fig{i}' for i in range(1,10)}|{f'FigS{i}' for i in range(1,14)}
+assert set(index.Figure_ID)=={f'Fig{i}' for i in range(1,10)}|{f'FigS{i}' for i in range(1,16)}
 for r in index.itertuples():
     for name in r.Source_Data.split(';'):assert (ROOT/name).is_file(),name
     ast.parse((ROOT/r.Plotting_Script).read_text());assert len(r.Submitted_PNG_SHA256)==64
@@ -24,4 +24,4 @@ assert qc.changed.sum()==6 and qc.rows.sum()==126
 mask=read_table('domain_masking_summary.tsv')
 assert set(mask.domain)=={'PATIENT','Q','TECH','CONTEXT','PROTEIN','PDO'}
 assert mask.cross_claim_status_transitions.eq(0).all()
-print('All 22 final figure mappings and display inputs verified; no images rendered.')
+print('All 24 final figure mappings and display inputs verified; no images rendered.')
