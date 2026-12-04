@@ -8,7 +8,7 @@ from _paths import data_path,read_table,dataset_bytes,OUTPUT_ROOT
 import csv,hashlib,io,itertools,json
 import pandas as pd
 from evidence.bridge import evidence_bridge
-catalog=json.loads((ROOT/'data/metadata/catalog.json').read_text());seen=set();n=0
+catalog=json.loads((ROOT/'metadata/catalog.json').read_text());seen=set();n=0
 for key,e in catalog.items():
     identity=tuple(e['files'])
     if identity in seen:continue
