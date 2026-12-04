@@ -1,5 +1,0 @@
-*.tsv -text
-*.tsv.gz -text
-*.npz -text
-*.json -text
-signatures/*.txt -text
