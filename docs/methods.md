@@ -1,6 +1,6 @@
 # Methods and parameters
 
-`data/metadata/current_parameters.json` records the current settings and seeds. Module configurations in `data/metadata/config/` preserve original computational choices. The dataset catalog distinguishes submitted results from inputs used to reconstruct them.
+`metadata/current_parameters.json` records the round-1 settings and seeds. Module configurations in `metadata/config/` preserve original computational choices. The dataset catalog distinguishes submitted results from inputs used to reconstruct them.
 
 ## Independent discovery and source representation
 
@@ -14,7 +14,7 @@ GSE196756 retains the historical 489-cell set, repaired 992 ALL-normalization an
 
 Expression scores use patient pseudobulk percentile ranks and detection-matched random sets. They are distinct from within-patient correlation Q. Reference Q uses RAW_RANK/HIST, >=20 cells, at most 500 cells, gene detection in >=3 cells and >=5%, >=10 variable genes and >=20% of platform-available members. Patient excess correlation is relative to 1,000 matched sets; mean Q gives equal weight to evaluable patients. Cohort tests use separate BH7 families by cohort, size and measurement specification. Percentile intervals use 2,000 patient resamples. Original reference intervals and separately seeded harmonized intervals are not merged.
 
-Patient p=(1+number of matched statistics>=observed−1e−12)/(B+1). Missing patients retain p=1 in the enrolled denominator. Partial conjunction is min(1,(N−u+1)p_(u)), with u=2 or u=8 of N=14 and separate Holm7 correction. First-step floors are 91/1,001 for PC2 and 49/1,001 for PC8. PC2 is resolution-limited; only reference C01/C02 pass PC8. GSE203067 remains descriptive with 2/4 evaluable patients. Nine measurement specifications per size retain separate depth/background results.
+Patient p=(1+number of matched statistics>=observed−1e−12)/(B+1). Missing patients retain p=1 in the enrolled denominator. Partial conjunction is min(1,(N−u+1)p_(u)), with u=2 or u=8 of N=14 and separate Holm7 correction. First-step floors are 91/1,001 for PC2 and 49/1,001 for PC8 in the round-1 1,000-draw reference analysis. PC2 is resolution-limited; only reference C01/C02 pass PC8. See [round2.md](round2.md) for the round-2 analysis. GSE203067 remains descriptive with 2/4 evaluable patients. Nine measurement specifications per size retain separate depth/background results.
 
 ## Bulk, histology and clinical endpoints
 
